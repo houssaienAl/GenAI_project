@@ -4,10 +4,10 @@ ESILV, MESIIN594526 Gen AI, final project. TD group: _to fill in_.
 
 | Group member | Main part (proposal, to adapt) |
 |---|---|
-| _name_ | Local model (`local_model/`) |
-| _name_ | Uncertainty score (`uncertainty/`) |
-| _name_ | API and interface (`api_model/`, `assistant.py`, `app.py`) |
-| _name_ | Evaluation and report (`evaluation/`, `report/`) |
+| _El houssaien Alouani_ | Local model (`local_model/`) |
+| _Mohamed Yassine Ben Tiba_ | Uncertainty score (`uncertainty/`) |
+| _Anis Amairi_ | API and interface (`api_model/`, `assistant.py`, `app.py`) |
+| _Wassim Ben Zina_ | Evaluation and report (`evaluation/`, `report/`) |
 
 An assistant that knows when it does not know. A small local model answers and measures
 its own uncertainty. If it is uncertain, a stronger model answers through an API.
