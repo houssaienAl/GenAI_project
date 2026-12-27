@@ -1,0 +1,4316 @@
+{
+ "model": {
+  "backend": "ollama",
+  "model": "llama3.2:3b",
+  "parameters": "3.2B",
+  "quantization": "Q4_K_M",
+  "size_gb": 2.02,
+  "digest": "3f2a687ed578",
+  "temperature": 1.0,
+  "max_new_tokens": 50
+ },
+ "evaluation": {
+  "tc_1243": [
+   {
+    "text": "Daughter",
+    "probability": 0.2502795795361583
+   },
+   {
+    "text": "Dynasty ( cevap of 2 words needed )",
+    "probability": 1.0039334150808136e-19
+   },
+   {
+    "text": "Step-granddaughter",
+    "probability": 0.0016945240209729833
+   },
+   {
+    "text": "Renate.",
+    "probability": 1.9693951294644128e-07
+   },
+   {
+    "text": "Mother/daughter",
+    "probability": 0.006043498107373907
+   },
+   {
+    "text": "Niece",
+    "probability": 0.034563634773351344
+   },
+   {
+    "text": "Mother/son.",
+    "probability": 0.000382357873838076
+   },
+   {
+    "text": "stepdaughter",
+    "probability": 0.0012651455015687556
+   },
+   {
+    "text": "Cousin",
+    "probability": 0.006899017081848036
+   },
+   {
+    "text": "Daughter.",
+    "probability": 0.0640914947221806
+   }
+  ],
+  "qw_13372": [
+   {
+    "text": "Euro",
+    "probability": 0.4645954621276574
+   },
+   {
+    "text": "Euro",
+    "probability": 0.4645954621276574
+   },
+   {
+    "text": "The Euro",
+    "probability": 0.11677982080250048
+   },
+   {
+    "text": "Euros.",
+    "probability": 0.023823204907822623
+   },
+   {
+    "text": "Euro.",
+    "probability": 0.09896374065879152
+   },
+   {
+    "text": "Euros",
+    "probability": 0.06778779737084203
+   },
+   {
+    "text": "Euro",
+    "probability": 0.4645954621276574
+   },
+   {
+    "text": "The Euro",
+    "probability": 0.11677982080250048
+   },
+   {
+    "text": "Euro",
+    "probability": 0.049649463361584815
+   },
+   {
+    "text": "The Euro.",
+    "probability": 0.0888571631252819
+   }
+  ],
+  "sfq_18423": [
+   {
+    "text": "Muriel Spark",
+    "probability": 0.3996469995458282
+   },
+   {
+    "text": "Kenneth Iおよび porque",
+    "probability": 7.736413303046058e-16
+   },
+   {
+    "text": "Muriel Spark.",
+    "probability": 0.5085840384132899
+   },
+   {
+    "text": "Muriel Spark.",
+    "probability": 0.5085840384132899
+   },
+   {
+    "text": "Muriel Spark",
+    "probability": 0.3996469995458282
+   },
+   {
+    "text": "Muriel Spark.",
+    "probability": 0.5085840384132899
+   },
+   {
+    "text": "Muriel Spark",
+    "probability": 0.3996469995458282
+   },
+   {
+    "text": "Muriel Spark.",
+    "probability": 0.5085840384132899
+   },
+   {
+    "text": "Iain Banks",
+    "probability": 0.01329626544391485
+   },
+   {
+    "text": "Muriel Spark.",
+    "probability": 0.5085840384132899
+   }
+  ],
+  "qg_233": [
+   {
+    "text": "Baseball",
+    "probability": 0.08596282448911768
+   },
+   {
+    "text": "Junior Hockey.",
+    "probability": 5.623207843591334e-07
+   },
+   {
+    "text": "Soccer",
+    "probability": 0.14808893272657517
+   },
+   {
+    "text": "Hockey.",
+    "probability": 0.08142879493763619
+   },
+   {
+    "text": "Ice hockey",
+    "probability": 0.014386229602006539
+   },
+   {
+    "text": "Hockey.",
+    "probability": 0.08142879493763619
+   },
+   {
+    "text": "soccer.",
+    "probability": 0.0010815952343832546
+   },
+   {
+    "text": "Soccer",
+    "probability": 0.14808893272657517
+   },
+   {
+    "text": "Hockey.",
+    "probability": 0.08142879493763619
+   },
+   {
+    "text": "Soccer.",
+    "probability": 0.15367892103301614
+   }
+  ],
+  "bb_7920": [
+   {
+    "text": "Sugarloaf Mountain",
+    "probability": 0.20088441661138098
+   },
+   {
+    "text": "Sugarloaf",
+    "probability": 0.000940435835447908
+   },
+   {
+    "text": "Corcovado.",
+    "probability": 0.2435747981182459
+   },
+   {
+    "text": "Corcovado.",
+    "probability": 0.2435747981182459
+   },
+   {
+    "text": "Sugarloaf Mountain and Corcovado Mountain. (Answer is often given as Corcovado Mountain)",
+    "probability": 1.734512780563826e-12
+   },
+   {
+    "text": "São Cristóvão.",
+    "probability": 0.0015906839083421906
+   },
+   {
+    "text": "Sugarloaf Mountain",
+    "probability": 0.20088441661138098
+   },
+   {
+    "text": "Corcovado.",
+    "probability": 0.2435747981182459
+   },
+   {
+    "text": "Coral Hills",
+    "probability": 2.719929415951085e-05
+   },
+   {
+    "text": "Corcovado.",
+    "probability": 0.2435747981182459
+   }
+  ],
+  "sfq_16704": [
+   {
+    "text": "William Morris",
+    "probability": 0.41432547461992947
+   },
+   {
+    "text": "Williams",
+    "probability": 0.00024459083371484677
+   },
+   {
+    "text": "William Morris",
+    "probability": 0.41432547461992947
+   },
+   {
+    "text": "William Morris.",
+    "probability": 0.5493227594565717
+   },
+   {
+    "text": "William Morris",
+    "probability": 0.41432547461992947
+   },
+   {
+    "text": "William Morris.",
+    "probability": 0.5493227594565717
+   },
+   {
+    "text": "William Morris.",
+    "probability": 0.5493227594565717
+   },
+   {
+    "text": "William Morris",
+    "probability": 0.41432547461992947
+   },
+   {
+    "text": "Georgiana Stern (also known as Sister Regina)",
+    "probability": 6.086458534211706e-13
+   },
+   {
+    "text": "William Morris.",
+    "probability": 0.5493227594565717
+   }
+  ],
+  "wh_2414": [
+   {
+    "text": "Don Ho",
+    "probability": 0.6003967119050753
+   },
+   {
+    "text": "Tomorrow belongs to",
+    "probability": 7.5662406200448e-09
+   },
+   {
+    "text": "Donovan",
+    "probability": 0.045269716819425265
+   },
+   {
+    "text": "Elvis Presley",
+    "probability": 0.003448286844700391
+   },
+   {
+    "text": "Don Ho",
+    "probability": 0.6003967119050753
+   },
+   {
+    "text": "Elvis",
+    "probability": 0.015461540124208853
+   },
+   {
+    "text": "Les Paul.",
+    "probability": 0.00031740953105463543
+   },
+   {
+    "text": "Don Ho",
+    "probability": 0.6003967119050753
+   },
+   {
+    "text": "Hank Williams",
+    "probability": 0.0009451817487542013
+   },
+   {
+    "text": "Don Ho.",
+    "probability": 0.18194610617689772
+   }
+  ],
+  "jp_2336": [
+   {
+    "text": "Secret Service",
+    "probability": 0.28108833433265623
+   },
+   {
+    "text": "Department of State",
+    "probability": 6.214076914617321e-06
+   },
+   {
+    "text": "The Secret Service.",
+    "probability": 0.22944865481799195
+   },
+   {
+    "text": "The Secret Service.",
+    "probability": 0.22944865481799195
+   },
+   {
+    "text": "Secret Service",
+    "probability": 0.28108833433265623
+   },
+   {
+    "text": "The Secret Service",
+    "probability": 0.05073076030779216
+   },
+   {
+    "text": "Secret Service.",
+    "probability": 0.3613893255263364
+   },
+   {
+    "text": "The Secret Service.",
+    "probability": 0.22944865481799195
+   },
+   {
+    "text": "U.S. Secret Service",
+    "probability": 0.024230103755658417
+   },
+   {
+    "text": "Secret Service.",
+    "probability": 0.3613893255263364
+   }
+  ],
+  "bt_85": [
+   {
+    "text": "Salt Lake City",
+    "probability": 0.4308148024284692
+   },
+   {
+    "text": "Salt Lake City",
+    "probability": 0.4308148024284692
+   },
+   {
+    "text": "Salt Lake City.",
+    "probability": 0.39462571728494866
+   },
+   {
+    "text": "Salt Lake City",
+    "probability": 0.4308148024284692
+   },
+   {
+    "text": "Salt Lake City",
+    "probability": 0.4308148024284692
+   },
+   {
+    "text": "Salt Lake City, Utah.",
+    "probability": 0.005729996742832927
+   },
+   {
+    "text": "Salt Lake City.",
+    "probability": 0.39462571728494866
+   },
+   {
+    "text": "Salt Lake City.",
+    "probability": 0.39462571728494866
+   },
+   {
+    "text": "Salt Lake City.",
+    "probability": 0.02310772901936956
+   },
+   {
+    "text": "Salt Lake City.",
+    "probability": 0.39462571728494866
+   }
+  ],
+  "sfq_11335": [
+   {
+    "text": "Anytown",
+    "probability": 9.135495276619536e-05
+   },
+   {
+    "text": "气岛 ( добавить some possible answers )",
+    "probability": 3.0827132241955653e-23
+   },
+   {
+    "text": "Jensenstown (previously Lympne, however it was changed to Jensenstown in 2020)",
+    "probability": 1.2277945554493883e-18
+   },
+   {
+    "text": "Bristol.",
+    "probability": 0.0003558000058494458
+   },
+   {
+    "text": "Durbanville in South Africa.",
+    "probability": 1.5799038060103848e-05
+   },
+   {
+    "text": "Bullivan Street",
+    "probability": 6.928732026598143e-07
+   },
+   {
+    "text": "Spokeith St",
+    "probability": 2.4256692240741836e-09
+   },
+   {
+    "text": "Johannesburg.",
+    "probability": 0.023252896871316067
+   },
+   {
+    "text": "Bath.",
+    "probability": 0.0009073697272482357
+   },
+   {
+    "text": "Sedgefield.",
+    "probability": 0.007200707637111854
+   }
+  ],
+  "qw_9143": [
+   {
+    "text": "Louis Zamperini",
+    "probability": 0.012925431077713625
+   },
+   {
+    "text": "萨ミュエル अखillesll án",
+    "probability": 6.490565418448581e-27
+   },
+   {
+    "text": "Manfred Koch",
+    "probability": 4.1853189631277024e-05
+   },
+   {
+    "text": "Lloyd \"Lightning\" Lovejoy.",
+    "probability": 3.6548039550459373e-10
+   },
+   {
+    "text": "Chuck Yeager",
+    "probability": 0.07373518163983227
+   },
+   {
+    "text": "Hemingway",
+    "probability": 5.233974810223337e-06
+   },
+   {
+    "text": "Chuck Yeager.",
+    "probability": 0.05379403183508414
+   },
+   {
+    "text": "Cliff McNamara.",
+    "probability": 6.472257044372113e-08
+   },
+   {
+    "text": "Erich Hartmann.",
+    "probability": 0.00030217456255376485
+   },
+   {
+    "text": "Nick Vanow is a commonly reported example.",
+    "probability": 2.7872661194839876e-12
+   }
+  ],
+  "sfq_1643": [
+   {
+    "text": "Trinidad",
+    "probability": 0.15574769862935672
+   },
+   {
+    "text": " Trinidad",
+    "probability": 0.013855464672809016
+   },
+   {
+    "text": "Trinidad",
+    "probability": 0.15574769862935672
+   },
+   {
+    "text": "Tobago",
+    "probability": 0.021445051944208166
+   },
+   {
+    "text": "Barbados",
+    "probability": 0.04187009350281235
+   },
+   {
+    "text": "Tobago",
+    "probability": 0.021445051944208166
+   },
+   {
+    "text": "Carriacou",
+    "probability": 0.00032525748713419785
+   },
+   {
+    "text": "Trinidad",
+    "probability": 0.15574769862935672
+   },
+   {
+    "text": "Grenada",
+    "probability": 0.003723975884916583
+   },
+   {
+    "text": "Trinidad.",
+    "probability": 0.3081551630802417
+   }
+  ],
+  "qb_5390": [
+   {
+    "text": "Tristan da Cunha.",
+    "probability": 0.04940411296013241
+   },
+   {
+    "text": " Tristan da CUNHA",
+    "probability": 4.1167214561331764e-07
+   },
+   {
+    "text": "Falkland Islands.",
+    "probability": 0.09747563669655947
+   },
+   {
+    "text": "Falkland Islands.",
+    "probability": 0.09747563669655947
+   },
+   {
+    "text": "Eleperor Islands",
+    "probability": 3.1476285979428576e-08
+   },
+   {
+    "text": "Falkland Islands.",
+    "probability": 0.09747563669655947
+   },
+   {
+    "text": "Saint Helenas.",
+    "probability": 1.2739678462215042e-05
+   },
+   {
+    "text": "Fernandes Islands.",
+    "probability": 0.0020265466224822374
+   },
+   {
+    "text": "Cape Verde",
+    "probability": 0.0014185295580260676
+   },
+   {
+    "text": "Fernandina, Martin, and South Georgia.",
+    "probability": 3.7558296477844724e-07
+   }
+  ],
+  "odql_9496": [
+   {
+    "text": "Flying Figure",
+    "probability": 1.0663873630216463e-05
+   },
+   {
+    "text": "について",
+    "probability": 7.69050975890549e-08
+   },
+   {
+    "text": "Charged",
+    "probability": 0.0013720901777252244
+   },
+   {
+    "text": "F Quebec.getChildAt",
+    "probability": 8.993522005911926e-17
+   },
+   {
+    "text": "Flying: objeto volante (wlp), icon, animal in flight (aanv).",
+    "probability": 1.428242609925042e-30
+   },
+   {
+    "text": "F WILLING",
+    "probability": 2.8266650094320442e-08
+   },
+   {
+    "text": "Flying: (e.g. flying lion)",
+    "probability": 5.2502819402317164e-05
+   },
+   {
+    "text": "Alone",
+    "probability": 8.668641554987537e-05
+   },
+   {
+    "text": "Aerious",
+    "probability": 2.9000450815145163e-05
+   },
+   {
+    "text": "Animatus.",
+    "probability": 0.0013941953434090423
+   }
+  ],
+  "odql_14306": [
+   {
+    "text": "Big Dipper",
+    "probability": 0.4777881526777851
+   },
+   {
+    "text": "Dubhe, Merkator, Phadra, Megrez, Alioth, Mizar and Alkaid.",
+    "probability": 4.8482873480793616e-12
+   },
+   {
+    "text": "The Big Dipper.",
+    "probability": 0.09289831500666133
+   },
+   {
+    "text": "The Big Dipper",
+    "probability": 0.1756312386823269
+   },
+   {
+    "text": "Big Dipper",
+    "probability": 0.4777881526777851
+   },
+   {
+    "text": "The Big Dipper.",
+    "probability": 0.09289831500666133
+   },
+   {
+    "text": "Big Dipper",
+    "probability": 0.4777881526777851
+   },
+   {
+    "text": "The Big Dipper.",
+    "probability": 0.09289831500666133
+   },
+   {
+    "text": "Dipper",
+    "probability": 0.003498884870494568
+   },
+   {
+    "text": "Big Dipper",
+    "probability": 0.4777881526777851
+   }
+  ],
+  "qb_189": [
+   {
+    "text": "Ear pain.",
+    "probability": 0.6725578668981336
+   },
+   {
+    "text": "Auditory pain",
+    "probability": 2.307981987635309e-06
+   },
+   {
+    "text": "Ear pain",
+    "probability": 0.053870241493162566
+   },
+   {
+    "text": "Headache.",
+    "probability": 0.03506190535235535
+   },
+   {
+    "text": "Ear pain.",
+    "probability": 0.6725578668981336
+   },
+   {
+    "text": " Ear pain.",
+    "probability": 0.010709159336081056
+   },
+   {
+    "text": "Ear pain.",
+    "probability": 0.6725578668981336
+   },
+   {
+    "text": "Ear pain",
+    "probability": 0.053870241493162566
+   },
+   {
+    "text": "Hearing pain (earache).",
+    "probability": 6.600188301303161e-06
+   },
+   {
+    "text": "Ear pain.",
+    "probability": 0.6725578668981336
+   }
+  ],
+  "odql_9168": [
+   {
+    "text": "Schindler's List",
+    "probability": 0.5916614826898823
+   },
+   {
+    "text": "Jurassic Park",
+    "probability": 0.013456542340334166
+   },
+   {
+    "text": "Schindler's List.",
+    "probability": 0.3487881651204156
+   },
+   {
+    "text": "Schindler's List.",
+    "probability": 0.3487881651204156
+   },
+   {
+    "text": "Schindler's List.",
+    "probability": 0.3487881651204156
+   },
+   {
+    "text": "Schindler's List",
+    "probability": 0.5916614826898823
+   },
+   {
+    "text": "Schindler's List.",
+    "probability": 0.3487881651204156
+   },
+   {
+    "text": "Schindler's List.",
+    "probability": 0.3487881651204156
+   },
+   {
+    "text": "Schindler's List",
+    "probability": 0.5916614826898823
+   },
+   {
+    "text": "Schindler's List",
+    "probability": 0.5916614826898823
+   }
+  ],
+  "bb_3805": [
+   {
+    "text": "pot tops",
+    "probability": 5.954374427417113e-07
+   },
+   {
+    "text": "污尺度",
+    "probability": 1.0001120785342668e-10
+   },
+   {
+    "text": "Kettle switches.",
+    "probability": 5.821805269273426e-09
+   },
+   {
+    "text": "Bottle corks.",
+    "probability": 0.0009092018257360886
+   },
+   {
+    "text": "Fish and Chips",
+    "probability": 1.9789202607426238e-05
+   },
+   {
+    "text": "Bottle caps",
+    "probability": 7.826962235471582e-05
+   },
+   {
+    "text": "Aleens.",
+    "probability": 7.923470461438275e-08
+   },
+   {
+    "text": "Tall Forgotten Statues Of US Presidents.",
+    "probability": 1.4960865727247616e-17
+   },
+   {
+    "text": "Bottled drinks.",
+    "probability": 0.0008046008384076561
+   },
+   {
+    "text": "Types of bobby pins",
+    "probability": 1.1775860114164156e-07
+   }
+  ],
+  "wh_2890": [
+   {
+    "text": "Barbie",
+    "probability": 0.41369673389355943
+   },
+   {
+    "text": " Barney",
+    "probability": 0.00034124071016108915
+   },
+   {
+    "text": "The Karachi Knot toy.",
+    "probability": 6.014609070537938e-15
+   },
+   {
+    "text": "Polly the Puzzle",
+    "probability": 4.334447694161505e-06
+   },
+   {
+    "text": "Beanie Babies",
+    "probability": 0.003760613896675797
+   },
+   {
+    "text": "I cannot provide information on the winner of Toy of the Year in 1997.",
+    "probability": 5.953301037472686e-09
+   },
+   {
+    "text": "Teddy Ruxpin.",
+    "probability": 0.013428403897503901
+   },
+   {
+    "text": "Barbie",
+    "probability": 0.41369673389355943
+   },
+   {
+    "text": "Cabbage Patch Kid.",
+    "probability": 0.0005756420390229117
+   },
+   {
+    "text": "Barbie.",
+    "probability": 0.16002831730991976
+   }
+  ],
+  "qw_11099": [
+   {
+    "text": "International soccer",
+    "probability": 0.044588121677459194
+   },
+   {
+    "text": "international soccer tournaments",
+    "probability": 0.0002515204227507771
+   },
+   {
+    "text": "World Soccer",
+    "probability": 0.00492517104484451
+   },
+   {
+    "text": "Soccer.",
+    "probability": 0.015426790068040732
+   },
+   {
+    "text": "Football (soccer)",
+    "probability": 0.029710079744525275
+   },
+   {
+    "text": "Soccer (Football)",
+    "probability": 0.00409214761375328
+   },
+   {
+    "text": "Football (Soccer).",
+    "probability": 0.00034539068853705327
+   },
+   {
+    "text": "World Cup",
+    "probability": 0.044887385266516
+   },
+   {
+    "text": "Soccer (Football)",
+    "probability": 0.00409214761375328
+   },
+   {
+    "text": "International Football.",
+    "probability": 0.002753976997962742
+   }
+  ],
+  "qb_9992": [
+   {
+    "text": "Mr. Pilkington.",
+    "probability": 0.20954498804928906
+   },
+   {
+    "text": "Jones",
+    "probability": 8.568576762490737e-05
+   },
+   {
+    "text": "represents Abraham Slank, who is not actually named in the novel",
+    "probability": 3.945975646053759e-18
+   },
+   {
+    "text": "NASCY Manor -  a human country belonging to Mr. Pilkington",
+    "probability": 2.820910716910624e-24
+   },
+   {
+    "text": "Mr. Pilkington.",
+    "probability": 0.20954498804928906
+   },
+   {
+    "text": "Nelson",
+    "probability": 0.0027795832026748647
+   },
+   {
+    "text": "Mr. Pilkett, the estate agent is unable to find a buyer as all the farms are owned by Mr. Pilkett, he owns Foxwood Farm.",
+    "probability": 1.3475175141727813e-20
+   },
+   {
+    "text": "Mr. Nash is the owner of Foxwood Farm in the novel 'Animal Farm'.",
+    "probability": 5.674228608424044e-08
+   },
+   {
+    "text": "Mollie is the owner of Foxwood Farm, who appears seeking a better life off the farm.",
+    "probability": 3.626342380599619e-14
+   },
+   {
+    "text": "Mr. Mowse",
+    "probability": 2.821528202801346e-06
+   }
+  ],
+  "tc_56": [
+   {
+    "text": "Heart failure",
+    "probability": 0.01832164529940784
+   },
+   {
+    "text": "Putting Penderecki to sleep due to bilateral pneumonia.",
+    "probability": 2.0123729866907984e-17
+   },
+   {
+    "text": "Cancer",
+    "probability": 0.03239787930370748
+   },
+   {
+    "text": "Cancer.",
+    "probability": 0.11349956169514562
+   },
+   {
+    "text": "Breast cancer.",
+    "probability": 0.1426869562671611
+   },
+   {
+    "text": "Cancer.",
+    "probability": 0.11349956169514562
+   },
+   {
+    "text": "Breast cancer.",
+    "probability": 0.1426869562671611
+   },
+   {
+    "text": "Lung cancer.",
+    "probability": 0.04071478468973095
+   },
+   {
+    "text": "A heart attack (1968).",
+    "probability": 1.7214380327765073e-06
+   },
+   {
+    "text": "Surgery, (Meryl Streep portrayed her in the film adaptation 'Scent of a Woman').",
+    "probability": 5.291519851627242e-23
+   }
+  ],
+  "qz_438": [
+   {
+    "text": "Belgium",
+    "probability": 0.2460423734319503
+   },
+   {
+    "text": "Neither France, Belgium, nor Switzerland.",
+    "probability": 0.0004600431905515057
+   },
+   {
+    "text": "Belgium",
+    "probability": 0.2460423734319503
+   },
+   {
+    "text": "Belgium.",
+    "probability": 0.6177014214353097
+   },
+   {
+    "text": "Belgium",
+    "probability": 0.2460423734319503
+   },
+   {
+    "text": "Belgium.",
+    "probability": 0.6177014214353097
+   },
+   {
+    "text": "Incorrect. The correct countries that frequently claim as origin were not mentioned, which typically would have led to France, Belgium, or Netherlands, but the USA have become famous with them too",
+    "probability": 3.791716589302665e-45
+   },
+   {
+    "text": "Belgium",
+    "probability": 0.2460423734319503
+   },
+   {
+    "text": "None of the above. French fries actually originate from the Netherlands, known as \"frites\" in French.",
+    "probability": 4.267891204948585e-09
+   },
+   {
+    "text": "Belgium.",
+    "probability": 0.6177014214353097
+   }
+  ],
+  "bb_4945": [
+   {
+    "text": "Associations",
+    "probability": 0.01952351835061985
+   },
+   {
+    "text": "единство",
+    "probability": 2.40151023327333e-08
+   },
+   {
+    "text": "Federation",
+    "probability": 0.04387752472601834
+   },
+   {
+    "text": "Bundesland (or \"Bundesland\" in German) translates to Federal State in English.",
+    "probability": 1.109122722788305e-12
+   },
+   {
+    "text": "League ( Bundes means \"federal\" and Liga \"league\")",
+    "probability": 8.775619548066086e-12
+   },
+   {
+    "text": "Bundes",
+    "probability": 0.0014572422292257364
+   },
+   {
+    "text": "Regions.",
+    "probability": 0.011571780021896088
+   },
+   {
+    "text": "Federations (of states)",
+    "probability": 0.0001257011318498065
+   },
+   {
+    "text": "\" Bund\" stands for \"League\"",
+    "probability": 1.326217707005731e-06
+   },
+   {
+    "text": "The federal, or in English, the confederation.",
+    "probability": 4.679968466297877e-10
+   }
+  ],
+  "bb_6461": [
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   },
+   {
+    "text": "One",
+    "probability": 0.017991263578377333
+   },
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   },
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   },
+   {
+    "text": "One.",
+    "probability": 0.08520932943634799
+   },
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   },
+   {
+    "text": "One.",
+    "probability": 0.08520932943634799
+   },
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   },
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   },
+   {
+    "text": "1",
+    "probability": 0.7432066822525506
+   }
+  ],
+  "tc_2300": [
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman",
+    "probability": 0.09756299958085547
+   },
+   {
+    "text": "Batman",
+    "probability": 0.09756299958085547
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   },
+   {
+    "text": "Batman.",
+    "probability": 0.8973947890254544
+   }
+  ],
+  "tc_938": [
+   {
+    "text": "A black bear named Ben.",
+    "probability": 0.026994210189839628
+   },
+   {
+    "text": "Bear",
+    "probability": 0.00038497648982166455
+   },
+   {
+    "text": "A bear",
+    "probability": 0.0009987960939855996
+   },
+   {
+    "text": "A black bear.",
+    "probability": 0.4538060695419068
+   },
+   {
+    "text": "The black bear.",
+    "probability": 0.011965833083563278
+   },
+   {
+    "text": "A black bear",
+    "probability": 0.03830839342457651
+   },
+   {
+    "text": "Black bear.",
+    "probability": 0.02328562824870942
+   },
+   {
+    "text": "A blackigator.",
+    "probability": 0.0028570896923428204
+   },
+   {
+    "text": "A black bear.",
+    "probability": 0.4538060695419068
+   },
+   {
+    "text": "A black black bear, Ernie - the title character in the classic children's book series.",
+    "probability": 1.1954613153117287e-22
+   }
+  ],
+  "qg_2646": [
+   {
+    "text": "Mongols",
+    "probability": 0.485749757190128
+   },
+   {
+    "text": "Nomadic Mongols.",
+    "probability": 0.00012885497942310961
+   },
+   {
+    "text": "Mongols.",
+    "probability": 0.46188785350886863
+   },
+   {
+    "text": "Mongols",
+    "probability": 0.485749757190128
+   },
+   {
+    "text": "Mongols",
+    "probability": 0.485749757190128
+   },
+   {
+    "text": "Mongols",
+    "probability": 0.485749757190128
+   },
+   {
+    "text": "Mongols.",
+    "probability": 0.46188785350886863
+   },
+   {
+    "text": "Mongols.",
+    "probability": 0.46188785350886863
+   },
+   {
+    "text": "Mongols",
+    "probability": 0.485749757190128
+   },
+   {
+    "text": "Mongol army.",
+    "probability": 0.0002761747636930972
+   }
+  ],
+  "wh_4331": [
+   {
+    "text": "The Garonne River forms the estuary of the same name.",
+    "probability": 2.9825121155956283e-06
+   },
+   {
+    "text": " deltas",
+    "probability": 2.084159385229114e-05
+   },
+   {
+    "text": "Garonne",
+    "probability": 0.019703644883845833
+   },
+   {
+    "text": "Gironde",
+    "probability": 0.1283606877837487
+   },
+   {
+    "text": "Bay of Biscay.",
+    "probability": 0.0016228066158632175
+   },
+   {
+    "text": "Gironde",
+    "probability": 0.1283606877837487
+   },
+   {
+    "text": "Arcachon Bay",
+    "probability": 0.012447158771860258
+   },
+   {
+    "text": "Gironde.",
+    "probability": 0.14204762019629424
+   },
+   {
+    "text": "Biarritz",
+    "probability": 0.00038606309842485986
+   },
+   {
+    "text": "Mouths of the Garonne (not.sw)",
+    "probability": 4.442615128977762e-15
+   }
+  ],
+  "odql_12334": [
+   {
+    "text": "Franz Schubert.",
+    "probability": 0.32385889677189084
+   },
+   {
+    "text": "Wer NGXsel",
+    "probability": 9.692568768635112e-15
+   },
+   {
+    "text": "Antonibracht",
+    "probability": 8.22334373499779e-09
+   },
+   {
+    "text": "Mozart (Leopold, to be specific)",
+    "probability": 3.182804185734698e-11
+   },
+   {
+    "text": "Franz Schubert.",
+    "probability": 0.32385889677189084
+   },
+   {
+    "text": "Mozart",
+    "probability": 0.0168350006627796
+   },
+   {
+    "text": "Franz Schubert.",
+    "probability": 0.32385889677189084
+   },
+   {
+    "text": "Schubert.",
+    "probability": 0.004625276430454381
+   },
+   {
+    "text": "Franz Schubert",
+    "probability": 0.00020903014068971934
+   },
+   {
+    "text": "Franz Lanner.",
+    "probability": 0.000966148556983347
+   }
+  ],
+  "sfq_22848": [
+   {
+    "text": "Crossword puzzle",
+    "probability": 0.20121681696424357
+   },
+   {
+    "text": "Emma",
+    "probability": 2.03598732819574e-08
+   },
+   {
+    "text": "Crossword puzzle.",
+    "probability": 0.6044911714172322
+   },
+   {
+    "text": "The crossword puzzle.",
+    "probability": 0.0692658162240891
+   },
+   {
+    "text": "Crossword puzzle.",
+    "probability": 0.6044911714172322
+   },
+   {
+    "text": "The crossword puzzle",
+    "probability": 0.004474033153773207
+   },
+   {
+    "text": "Crossword puzzle.",
+    "probability": 0.6044911714172322
+   },
+   {
+    "text": "Crossword Puzzle",
+    "probability": 0.007988974361358838
+   },
+   {
+    "text": "The crossword puzzle.",
+    "probability": 0.0692658162240891
+   },
+   {
+    "text": "Crossword puzzle.",
+    "probability": 0.6044911714172322
+   }
+  ],
+  "qg_2514": [
+   {
+    "text": "1958",
+    "probability": 0.5713836998745853
+   },
+   {
+    "text": "NASA was founded October 1, 1958.",
+    "probability": 3.10968119594408e-07
+   },
+   {
+    "text": "1958",
+    "probability": 0.5713836998745853
+   },
+   {
+    "text": "1958.",
+    "probability": 0.19645458745617136
+   },
+   {
+    "text": "1915",
+    "probability": 0.0708715044131399
+   },
+   {
+    "text": "1958",
+    "probability": 0.5713836998745853
+   },
+   {
+    "text": "1915.",
+    "probability": 0.009310327606351499
+   },
+   {
+    "text": "1958",
+    "probability": 0.5713836998745853
+   },
+   {
+    "text": "The year is not specified.",
+    "probability": 1.720274049916066e-05
+   },
+   {
+    "text": "1958.",
+    "probability": 0.19645458745617136
+   }
+  ],
+  "bt_4365": [
+   {
+    "text": "Beora",
+    "probability": 3.0040533323006853e-07
+   },
+   {
+    "text": "Navigators.",
+    "probability": 1.2315162071967876e-05
+   },
+   {
+    "text": "Huckleberry Finn.",
+    "probability": 0.05121915161904688
+   },
+   {
+    "text": "Guitea",
+    "probability": 2.683381666169085e-08
+   },
+   {
+    "text": "Odysseus (Homer's Odyssey)",
+    "probability": 0.0009515331272038563
+   },
+   {
+    "text": "Einstein.",
+    "probability": 0.00018231781058494659
+   },
+   {
+    "text": "Hanomagoh",
+    "probability": 5.2441384738823194e-08
+   },
+   {
+    "text": "Homer",
+    "probability": 0.001391414503874888
+   },
+   {
+    "text": "Bilbo Baggins",
+    "probability": 0.0012561156874732746
+   },
+   {
+    "text": "Ramses II.",
+    "probability": 0.00013701021362900648
+   }
+  ],
+  "sfq_8582": [
+   {
+    "text": "Tokyo",
+    "probability": 0.3807422174958628
+   },
+   {
+    "text": "Tokyo.",
+    "probability": 0.6119397417502042
+   },
+   {
+    "text": "Tokyo",
+    "probability": 0.3807422174958628
+   },
+   {
+    "text": "Tokyo.",
+    "probability": 0.6119397417502042
+   },
+   {
+    "text": "Tokyo",
+    "probability": 0.3807422174958628
+   },
+   {
+    "text": "Tokyo.",
+    "probability": 0.6119397417502042
+   },
+   {
+    "text": "Tokyo.",
+    "probability": 0.6119397417502042
+   },
+   {
+    "text": "Tokyo",
+    "probability": 0.3807422174958628
+   },
+   {
+    "text": "Tokyo.",
+    "probability": 0.6119397417502042
+   },
+   {
+    "text": "Tokyo.",
+    "probability": 0.6119397417502042
+   }
+  ],
+  "qb_4040": [
+   {
+    "text": "Wrexham",
+    "probability": 0.003783335191060279
+   },
+   {
+    "text": "Watford.",
+    "probability": 0.26983148258639755
+   },
+   {
+    "text": "Wimbledon",
+    "probability": 0.006930296236087446
+   },
+   {
+    "text": "Walterton & Hainault Rovers isn't the most well-known answer is Bromley but I'm going to give you a shorter answer, the team that play their home games at Vicarage Road is: \nThe Athletic Grounds (",
+    "probability": 2.439495683865927e-39
+   },
+   {
+    "text": "Watford FC",
+    "probability": 0.023655953873821887
+   },
+   {
+    "text": "Walterton Westbrook.",
+    "probability": 4.8319241223180076e-09
+   },
+   {
+    "text": "Watford.",
+    "probability": 0.26983148258639755
+   },
+   {
+    "text": "Wolverhampton Wanderers.",
+    "probability": 0.0793020388500199
+   },
+   {
+    "text": "Wolverhampton Wanderers",
+    "probability": 0.1323604569218439
+   },
+   {
+    "text": "Wolverhamptonieder",
+    "probability": 7.310865282083143e-09
+   }
+  ],
+  "sfq_15011": [
+   {
+    "text": "Pringles crisps.",
+    "probability": 0.0006511864869824669
+   },
+   {
+    "text": "ويज़ (牛dart)",
+    "probability": 7.918296079558107e-19
+   },
+   {
+    "text": "Broadsaley's Cup of Tea.",
+    "probability": 5.743398779768603e-14
+   },
+   {
+    "text": "Bmunition.",
+    "probability": 7.480738158360255e-08
+   },
+   {
+    "text": "Ambrol",
+    "probability": 0.00028911757731418
+   },
+   {
+    "text": "Basil F vase.",
+    "probability": 5.922853432030457e-12
+   },
+   {
+    "text": " Bran Flakes",
+    "probability": 0.0005657894566064598
+   },
+   {
+    "text": "Dulwich Pie Crust.",
+    "probability": 6.765643010668047e-09
+   },
+   {
+    "text": "Arrar ende range of baked beans",
+    "probability": 2.2332058875232516e-21
+   },
+   {
+    "text": "Nestle's \" statutory\" carob bars.",
+    "probability": 7.692411762681816e-21
+   }
+  ],
+  "qb_9589": [
+   {
+    "text": "World War I",
+    "probability": 0.45810564232857
+   },
+   {
+    "text": "WWI.",
+    "probability": 0.0014927284820532
+   },
+   {
+    "text": "World War I.",
+    "probability": 0.5203433543200662
+   },
+   {
+    "text": "World War I",
+    "probability": 0.45810564232857
+   },
+   {
+    "text": "World War I",
+    "probability": 0.45810564232857
+   },
+   {
+    "text": "World War I",
+    "probability": 0.45810564232857
+   },
+   {
+    "text": "World War I.",
+    "probability": 0.5203433543200662
+   },
+   {
+    "text": "World War I.",
+    "probability": 0.5203433543200662
+   },
+   {
+    "text": "World War I",
+    "probability": 0.45810564232857
+   },
+   {
+    "text": "World War I.",
+    "probability": 0.5203433543200662
+   }
+  ],
+  "odql_2399": [
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   },
+   {
+    "text": "Gran Canaria",
+    "probability": 0.04046357610262407
+   },
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   },
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   },
+   {
+    "text": "Gran Canaria (Genoese navigator Lanfranc de Pavia)",
+    "probability": 1.8238565019007234e-10
+   },
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   },
+   {
+    "text": "Gran Canaria.",
+    "probability": 0.06347316669495416
+   },
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   },
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   },
+   {
+    "text": "Lanzarote.",
+    "probability": 0.41810190640790657
+   }
+  ],
+  "sfq_19250": [
+   {
+    "text": "Greenpeace initiate Dorothy Harvey and Michael Alberstaedter & Anita Roddick",
+    "probability": 1.810458032661615e-26
+   },
+   {
+    "text": "Khi CETT",
+    "probability": 7.542764450434278e-15
+   },
+   {
+    "text": "Lorraine Schwartz",
+    "probability": 0.0013208275029555213
+   },
+   {
+    "text": "Brenda Lopez and Orsini, along with Anita Roddick",
+    "probability": 3.5598857613424274e-11
+   },
+   {
+    "text": "Guy Winthrop",
+    "probability": 0.00019617397800214445
+   },
+   {
+    "text": "Brenda Patton.",
+    "probability": 1.9708324460902135e-07
+   },
+   {
+    "text": "Dick Engholm.",
+    "probability": 1.1419249165085793e-05
+   },
+   {
+    "text": "Lush Founded by Lush.",
+    "probability": 8.822317850413256e-11
+   },
+   {
+    "text": "Aung San Suu Kyi initially named The Body Shop, after a friend of hers, but it was later taken over by Anita Roddick.",
+    "probability": 3.9407414340304164e-22
+   },
+   {
+    "text": "Annie Sombro",
+    "probability": 8.954900346472614e-10
+   }
+  ],
+  "qw_10929": [
+   {
+    "text": "Three Blind Mice",
+    "probability": 3.0927042481663007e-06
+   },
+   {
+    "text": "脟_ASSassistant\n\nIt Looks Like You Cut That Off Part",
+    "probability": 2.854080599275616e-19
+   },
+   {
+    "text": "The Inspector Morse series.",
+    "probability": 4.062168195003648e-06
+   },
+   {
+    "text": "I Could Be So Good for You (1999)",
+    "probability": 5.37008692518034e-07
+   },
+   {
+    "text": "Seven of Seven",
+    "probability": 9.917524781734566e-07
+   },
+   {
+    "text": "H匿enuous.",
+    "probability": 5.563294813025939e-10
+   },
+   {
+    "text": "Absolutely Fabulous.",
+    "probability": 0.02771658705679121
+   },
+   {
+    "text": "Alf",
+    "probability": 0.0022625968538692795
+   },
+   {
+    "text": "Buck House",
+    "probability": 0.0003633797509251973
+   },
+   {
+    "text": "Only Fools and Horses.",
+    "probability": 0.09775580184217328
+   }
+  ],
+  "sfq_7739": [
+   {
+    "text": "Beaujolais.",
+    "probability": 0.7170233664915076
+   },
+   {
+    "text": " Beaujolais.",
+    "probability": 0.009525158505478642
+   },
+   {
+    "text": "Beaujolais.",
+    "probability": 0.7170233664915076
+   },
+   {
+    "text": "Burgundy.",
+    "probability": 0.04583692041113536
+   },
+   {
+    "text": "Beaujolais.",
+    "probability": 0.7170233664915076
+   },
+   {
+    "text": "Burgundy",
+    "probability": 0.021795246772457855
+   },
+   {
+    "text": "Beaujolais.",
+    "probability": 0.7170233664915076
+   },
+   {
+    "text": "Beaujolais.",
+    "probability": 0.7170233664915076
+   },
+   {
+    "text": "Burgundy",
+    "probability": 0.021795246772457855
+   },
+   {
+    "text": "Beaujolais",
+    "probability": 0.16632776775159597
+   }
+  ],
+  "qb_10267": [
+   {
+    "text": "Shintoism",
+    "probability": 0.06603137189846968
+   },
+   {
+    "text": " Buddhism",
+    "probability": 0.000727513328097158
+   },
+   {
+    "text": "Shinto",
+    "probability": 0.1006897434822017
+   },
+   {
+    "text": "Shinto.",
+    "probability": 0.535232205726578
+   },
+   {
+    "text": "Shintoism was disestablished as the state religion of Japan after WWII.",
+    "probability": 0.006132078685275746
+   },
+   {
+    "text": "Shinto.",
+    "probability": 0.535232205726578
+   },
+   {
+    "text": "Shinto.",
+    "probability": 0.535232205726578
+   },
+   {
+    "text": "Shinto",
+    "probability": 0.1006897434822017
+   },
+   {
+    "text": "Buddhism.",
+    "probability": 0.006792913136791963
+   },
+   {
+    "text": "Shinto.",
+    "probability": 0.535232205726578
+   }
+  ],
+  "odql_14997": [
+   {
+    "text": "The Jungle Book",
+    "probability": 0.06505116740577584
+   },
+   {
+    "text": "Kennilworth",
+    "probability": 0.0019509153994299341
+   },
+   {
+    "text": "The Jungle Book by Rudyard Kipling.",
+    "probability": 0.11093439100450586
+   },
+   {
+    "text": "Twin Muse",
+    "probability": 7.573787056531439e-10
+   },
+   {
+    "text": "The Wind in the Willows.",
+    "probability": 0.16504292597815678
+   },
+   {
+    "text": "Kipling",
+    "probability": 0.005807728550407434
+   },
+   {
+    "text": "The Wind in the Willows by Kenneth Grahame.",
+    "probability": 0.07217987116188992
+   },
+   {
+    "text": "The Wind in the Willows.",
+    "probability": 0.16504292597815678
+   },
+   {
+    "text": "\"Island of Dr. Moreau.\"",
+    "probability": 1.3282544343641874e-07
+   },
+   {
+    "text": "The Wolf-Child, by Rudyard Kipling.",
+    "probability": 7.706060804683283e-06
+   }
+  ],
+  "odql_7470": [
+   {
+    "text": "Independence Day",
+    "probability": 0.2758004074029229
+   },
+   {
+    "text": "Independence Day",
+    "probability": 0.2758004074029229
+   },
+   {
+    "text": "Independence Day.",
+    "probability": 0.7172441615485521
+   },
+   {
+    "text": "Independence Day.",
+    "probability": 0.7172441615485521
+   },
+   {
+    "text": "Independence Day.",
+    "probability": 0.7172441615485521
+   },
+   {
+    "text": "Independence Day",
+    "probability": 0.2758004074029229
+   },
+   {
+    "text": "Independence Day.",
+    "probability": 0.7172441615485521
+   },
+   {
+    "text": "Independence Day.",
+    "probability": 0.7172441615485521
+   },
+   {
+    "text": "Independence Day",
+    "probability": 0.2758004074029229
+   },
+   {
+    "text": "Independence Day.",
+    "probability": 0.7172441615485521
+   }
+  ],
+  "dpql_4066": [
+   {
+    "text": "Veni Vidi Vici",
+    "probability": 0.00014929378810498947
+   },
+   {
+    "text": " قطع",
+    "probability": 2.268561370008121e-07
+   },
+   {
+    "text": "\"Son fermentum laetitia\" translates to \"Let feeling be our ferment,\" but the motto is more frequently given as \"Ex Cellence\" (\"Out of Excellence\").",
+    "probability": 3.3689663906469124e-41
+   },
+   {
+    "text": "\"Pack Mule to the World\"",
+    "probability": 2.2117758905052306e-10
+   },
+   {
+    "text": "Swift is swift",
+    "probability": 3.847208904106768e-09
+   },
+   {
+    "text": "\"Ma non amo\" (I do not love).",
+    "probability": 3.057876245072991e-07
+   },
+   {
+    "text": "\"Moriem Te Habemus\" (\"We Have Killed Thee,\" Latin for \"We have killed you\")",
+    "probability": 2.6334746861585777e-18
+   },
+   {
+    "text": "\"Ex cellaris non est meus\" Which translates to \"Not from my cellar\".",
+    "probability": 7.93354229348625e-13
+   },
+   {
+    "text": "\"Excellence and integrity\"\nand its shortened form is \"Quality\"",
+    "probability": 7.768088596802612e-14
+   },
+   {
+    "text": "\"Verisimiludo\" (Verisimilitude).",
+    "probability": 7.437006985137065e-09
+   }
+  ],
+  "bb_5043": [
+   {
+    "text": "Apple iPhone",
+    "probability": 0.10375948038239838
+   },
+   {
+    "text": "BMW",
+    "probability": 0.0019832855575338177
+   },
+   {
+    "text": "iPod",
+    "probability": 0.1896393301317464
+   },
+   {
+    "text": "Iphones.",
+    "probability": 0.00017100632638836615
+   },
+   {
+    "text": "iPhone.",
+    "probability": 0.06798107535870465
+   },
+   {
+    "text": "I Phone.",
+    "probability": 5.254570581958704e-05
+   },
+   {
+    "text": "iPhone.",
+    "probability": 0.06798107535870465
+   },
+   {
+    "text": "iPod",
+    "probability": 0.1896393301317464
+   },
+   {
+    "text": "Bent Apple",
+    "probability": 2.775555192517287e-05
+   },
+   {
+    "text": "iPod.",
+    "probability": 0.05473743048401129
+   }
+  ],
+  "sfq_15794": [
+   {
+    "text": "Ontario",
+    "probability": 0.2596281737957028
+   },
+   {
+    "text": "Ontario.",
+    "probability": 0.7303099017241612
+   },
+   {
+    "text": "Ontario",
+    "probability": 0.2596281737957028
+   },
+   {
+    "text": "Ontario.",
+    "probability": 0.7303099017241612
+   },
+   {
+    "text": "Ontario",
+    "probability": 0.2596281737957028
+   },
+   {
+    "text": "Ontario.",
+    "probability": 0.7303099017241612
+   },
+   {
+    "text": "Ontario.",
+    "probability": 0.7303099017241612
+   },
+   {
+    "text": "Ontario",
+    "probability": 0.2596281737957028
+   },
+   {
+    "text": "Ontario.",
+    "probability": 0.7303099017241612
+   },
+   {
+    "text": "Ontario.",
+    "probability": 0.7303099017241612
+   }
+  ],
+  "sfq_1033": [
+   {
+    "text": "Hyperbole",
+    "probability": 0.16421603703547183
+   },
+   {
+    "text": "Hyperbole.",
+    "probability": 0.6713174528088495
+   },
+   {
+    "text": "Hyperbole",
+    "probability": 0.16421603703547183
+   },
+   {
+    "text": " hyperbole.",
+    "probability": 0.002073454269090968
+   },
+   {
+    "text": "Hyperbole",
+    "probability": 0.16421603703547183
+   },
+   {
+    "text": "An exaggeration",
+    "probability": 0.0011676094388679413
+   },
+   {
+    "text": "Hyperbole.",
+    "probability": 0.6713174528088495
+   },
+   {
+    "text": "Hyperbole",
+    "probability": 0.16421603703547183
+   },
+   {
+    "text": "Exaggeration",
+    "probability": 0.007925848638802012
+   },
+   {
+    "text": "Hyperbole.",
+    "probability": 0.6713174528088495
+   }
+  ],
+  "bt_3225": [
+   {
+    "text": "Manic Street Preachers",
+    "probability": 0.09834756731575714
+   },
+   {
+    "text": "จากคำถามบอกว่า Kelly Jones และ Richard Jones เป็นชื่อที่เหลือ แต่ไม่บอกชื่อของ Richard Cable หรือชื่อของกลุ่ม นั่นหมายความว่าไม่สามารถให้",
+    "probability": 5.362231643025436e-33
+   },
+   {
+    "text": "The Darkness",
+    "probability": 0.04519684223376638
+   },
+   {
+    "text": "N GPArch",
+    "probability": 7.270773271304833e-15
+   },
+   {
+    "text": "Orange Juice",
+    "probability": 0.00010587565425058205
+   },
+   {
+    "text": "Kaiser Chiefs",
+    "probability": 0.0021919272371474898
+   },
+   {
+    "text": "Leonard's sons",
+    "probability": 3.1616348674807405e-11
+   },
+   {
+    "text": "The Cardigans",
+    "probability": 0.07316686344235859
+   },
+   {
+    "text": "Doves",
+    "probability": 0.00010168971015827157
+   },
+   {
+    "text": "The Cardles",
+    "probability": 6.0758093003785056e-05
+   }
+  ],
+  "bb_7437": [
+   {
+    "text": "Sarahrather",
+    "probability": 5.790282467833334e-07
+   },
+   {
+    "text": "Charlotte Laurin",
+    "probability": 6.620640635699137e-06
+   },
+   {
+    "text": "Not Cher",
+    "probability": 1.0525819532295962e-08
+   },
+   {
+    "text": "Liza Minnelli.",
+    "probability": 0.011318249528079166
+   },
+   {
+    "text": "Jane Birkin",
+    "probability": 0.14308304959530363
+   },
+   {
+    "text": "Liza Minnelli",
+    "probability": 0.028872321968367528
+   },
+   {
+    "text": "Charlie Byrns",
+    "probability": 1.2797585853919537e-06
+   },
+   {
+    "text": "Brigitte Bardot.",
+    "probability": 0.09628459049142749
+   },
+   {
+    "text": "Coco Chanel",
+    "probability": 0.0002378242172233334
+   },
+   {
+    "text": "Brigitte Bardot",
+    "probability": 0.07323919873001744
+   }
+  ]
+ },
+ "calibration": {
+  "sfq_8841": [
+   {
+    "text": "Vodka",
+    "probability": 0.5218202451075886
+   },
+   {
+    "text": "inject上げVodka",
+    "probability": 2.229356675397024e-16
+   },
+   {
+    "text": "Vodka",
+    "probability": 0.5218202451075886
+   },
+   {
+    "text": "Vodka.",
+    "probability": 0.4554810022973766
+   },
+   {
+    "text": "Vodka",
+    "probability": 0.5218202451075886
+   }
+  ],
+  "qb_3160": [
+   {
+    "text": "Rastafarianism.",
+    "probability": 0.06812426834998792
+   },
+   {
+    "text": "Bahá'ís.",
+    "probability": 1.3276678029539021e-06
+   },
+   {
+    "text": "Jamaican Rastafarians.",
+    "probability": 0.01536703452962905
+   },
+   {
+    "text": "Jamaican Rastafarianism.",
+    "probability": 0.008974549417270548
+   },
+   {
+    "text": "Not enough information is provided in the question to directly state which religion the groups suffer, locksmen, and Dreads follow. However, based on internet culture and connotations, \"Dreads\" often refer to followers of the Rastafarian",
+    "probability": 4.832910284710968e-29
+   }
+  ],
+  "bb_4306": [
+   {
+    "text": "Solid",
+    "probability": 0.15653925069335098
+   },
+   {
+    "text": "Liquid",
+    "probability": 0.00288059609452911
+   },
+   {
+    "text": "Viscoelastic substance.",
+    "probability": 0.005382249737339494
+   },
+   {
+    "text": "Thermal.",
+    "probability": 7.300136585322009e-05
+   },
+   {
+    "text": "Solids",
+    "probability": 0.11347495488824415
+   }
+  ],
+  "odql_5893": [
+   {
+    "text": "Oscar Hammerstein II and Alan Lerner (music and lyrics), with Charles Strouse (musical arrangements for 'Showboat').",
+    "probability": 3.748047511697283e-15
+   },
+   {
+    "text": "Cole Porter.",
+    "probability": 0.019285108512286524
+   },
+   {
+    "text": "Oscar Hammerstein II.",
+    "probability": 0.1210549276752916
+   },
+   {
+    "text": "Oscar Hammerstein II, and Richard Rodgers.",
+    "probability": 0.0002292890277609033
+   },
+   {
+    "text": "Jerome Kern",
+    "probability": 0.00927525281904196
+   }
+  ],
+  "sfq_12250": [
+   {
+    "text": "The Pirates of Penzance.",
+    "probability": 0.14292809256391534
+   },
+   {
+    "text": "Gilbert and Sullivan's \"The Story of the Gipsies\"",
+    "probability": 4.154318794944158e-09
+   },
+   {
+    "text": "Hagine",
+    "probability": 1.5890347137270418e-07
+   },
+   {
+    "text": "HMS Pinafore.",
+    "probability": 0.013562530337873281
+   },
+   {
+    "text": "Patience",
+    "probability": 0.01949709601901721
+   }
+  ],
+  "bb_4540": [
+   {
+    "text": "Philosopher",
+    "probability": 0.35416262147196537
+   },
+   {
+    "text": "philosopher.",
+    "probability": 0.0072647187950936705
+   },
+   {
+    "text": "Philosopher",
+    "probability": 0.35416262147196537
+   },
+   {
+    "text": "Philosopher.",
+    "probability": 0.6194722305760755
+   },
+   {
+    "text": "Philosopher",
+    "probability": 0.35416262147196537
+   }
+  ],
+  "odql_5788": [
+   {
+    "text": "Oliver Twist",
+    "probability": 0.0489724241541035
+   },
+   {
+    "text": "Nicholas Nickleby.",
+    "probability": 0.11658593536789984
+   },
+   {
+    "text": "Cobil神yssey",
+    "probability": 1.0325327683287643e-16
+   },
+   {
+    "text": "Barnaby Rudge.",
+    "probability": 0.08332933250911469
+   },
+   {
+    "text": "Nicholas Nickleby.",
+    "probability": 0.11658593536789984
+   }
+  ],
+  "jp_1347": [
+   {
+    "text": "Coconut Shell",
+    "probability": 0.0062238265707176285
+   },
+   {
+    "text": "Flying Fountain.",
+    "probability": 4.514273779206913e-06
+   },
+   {
+    "text": "Horns of Power (i.e. cup from Holy Grail)",
+    "probability": 1.6485192325727061e-15
+   },
+   {
+    "text": "Elixir of Life from the elixir cup.",
+    "probability": 9.890716634653756e-11
+   },
+   {
+    "text": "Coconut Shell",
+    "probability": 0.0062238265707176285
+   }
+  ],
+  "dpql_2608": [
+   {
+    "text": "The Mission",
+    "probability": 0.004817041770324688
+   },
+   {
+    "text": "GreekENAME (нодAaE journal ozdressamars')",
+    "probability": 1.700794848472774e-50
+   },
+   {
+    "text": "The Shelter",
+    "probability": 0.007332897405059603
+   },
+   {
+    "text": "The Mission (UK) and The Mission (USA)",
+    "probability": 5.620891960629684e-07
+   },
+   {
+    "text": "Big Issue",
+    "probability": 0.08767810662919723
+   }
+  ],
+  "qb_7011": [
+   {
+    "text": "Dick Turpin",
+    "probability": 0.37033543649332706
+   },
+   {
+    "text": "Billy Bones.",
+    "probability": 1.764401702118388e-06
+   },
+   {
+    "text": "John Howe",
+    "probability": 5.4138541781132404e-05
+   },
+   {
+    "text": "Kitty Scott",
+    "probability": 1.4074462052873088e-08
+   },
+   {
+    "text": "Dick Turpin",
+    "probability": 0.37033543649332706
+   }
+  ],
+  "qg_4051": [
+   {
+    "text": "None (Washington D.C. is not a state and thus has no electoral votes)",
+    "probability": 1.048889685232338e-05
+   },
+   {
+    "text": " Minh",
+    "probability": 1.0720011461475449e-08
+   },
+   {
+    "text": "3",
+    "probability": 0.01568660032756404
+   },
+   {
+    "text": "0",
+    "probability": 0.12536645949858832
+   },
+   {
+    "text": "Washington is not a person and doesn't participate in the Electoral College. However, I'm assuming you are asking about the last US presidential election.\n\nWashington D.C. (not the first president) has 3 electoral votes.",
+    "probability": 1.2537459900160546e-17
+   }
+  ],
+  "bb_3916": [
+   {
+    "text": "Polesiked Swimming",
+    "probability": 2.030752992130191e-14
+   },
+   {
+    "text": "Stick skating.",
+    "probability": 5.712933041347617e-06
+   },
+   {
+    "text": "Gymnastics.",
+    "probability": 0.08017441859472083
+   },
+   {
+    "text": "Diving.",
+    "probability": 0.03872816618089838
+   },
+   {
+    "text": "Diving",
+    "probability": 0.0009141568374568074
+   }
+  ],
+  "sfq_11764": [
+   {
+    "text": "Yuvraj Singh",
+    "probability": 0.2043500302537129
+   },
+   {
+    "text": "Hamilton",
+    "probability": 1.253251315129802e-05
+   },
+   {
+    "text": "Yuvraj Singh.",
+    "probability": 0.3211152354634274
+   },
+   {
+    "text": "Jvirt Sodhi.",
+    "probability": 1.1666805436195801e-08
+   },
+   {
+    "text": "KS V_____",
+    "probability": 5.981640148441103e-12
+   }
+  ],
+  "sfq_21776": [
+   {
+    "text": "1948",
+    "probability": 0.33900931605375995
+   },
+   {
+    "text": "October 1959",
+    "probability": 5.285426862277505e-07
+   },
+   {
+    "text": "1954",
+    "probability": 0.2380243004619602
+   },
+   {
+    "text": "1968.",
+    "probability": 0.0018940195982192394
+   },
+   {
+    "text": "1948",
+    "probability": 0.33900931605375995
+   }
+  ],
+  "sfq_25261": [
+   {
+    "text": "Aviva",
+    "probability": 0.15356464477779067
+   },
+   {
+    "text": "Nationwide.",
+    "probability": 0.0019894208229918205
+   },
+   {
+    "text": "Aviva",
+    "probability": 0.15356464477779067
+   },
+   {
+    "text": "It became Aviva.",
+    "probability": 0.005602875704493394
+   },
+   {
+    "text": "Norwich Union changed its name to Aviva in 2009.",
+    "probability": 0.032977172647665004
+   }
+  ],
+  "qb_1285": [
+   {
+    "text": " Sue Barker",
+    "probability": 0.0009301528577355288
+   },
+   {
+    "text": "Rufty the Ruffey",
+    "probability": 3.289176299292548e-15
+   },
+   {
+    "text": "Max keen",
+    "probability": 1.4422200467676166e-06
+   },
+   {
+    "text": "Molly Tingley, and later, Susan Calman.",
+    "probability": 5.245407159277561e-14
+   },
+   {
+    "text": "Susie Dent & Alexander Armstrong ( occasionally Philip Schofield).",
+    "probability": 4.074144465988054e-15
+   }
+  ],
+  "qb_5532": [
+   {
+    "text": "Origami",
+    "probability": 0.1822834525436198
+   },
+   {
+    "text": "Origami.",
+    "probability": 0.7294678994673
+   },
+   {
+    "text": "Origami",
+    "probability": 0.1822834525436198
+   },
+   {
+    "text": " Origami.",
+    "probability": 0.016421009137393684
+   },
+   {
+    "text": "Origami",
+    "probability": 0.1822834525436198
+   }
+  ],
+  "bb_14": [
+   {
+    "text": "Angela Merkel",
+    "probability": 0.5733389833344698
+   },
+   {
+    "text": "Angel Merkel.",
+    "probability": 0.004753105221107943
+   },
+   {
+    "text": "Angela Merkel",
+    "probability": 0.5733389833344698
+   },
+   {
+    "text": "Angela Merkel",
+    "probability": 0.5733389833344698
+   },
+   {
+    "text": "Angela Merkel",
+    "probability": 0.5733389833344698
+   }
+  ],
+  "sfq_2281": [
+   {
+    "text": "The Caucasus Mountains.",
+    "probability": 0.1449146681766123
+   },
+   {
+    "text": "Kahtarina",
+    "probability": 2.7355006351432623e-09
+   },
+   {
+    "text": "The Caucasus.",
+    "probability": 0.455427025933552
+   },
+   {
+    "text": "Caucasus mountain range.",
+    "probability": 0.0005533585290556713
+   },
+   {
+    "text": "the Caucasus Mountains.",
+    "probability": 0.00022576373078913054
+   }
+  ],
+  "sfq_23498": [
+   {
+    "text": "Yetnes",
+    "probability": 3.8660242729844914e-07
+   },
+   {
+    "text": "Yorkshire Dales",
+    "probability": 0.0031711392002460137
+   },
+   {
+    "text": "Dales",
+    "probability": 0.006734845855434037
+   },
+   {
+    "text": "Dursley Downs",
+    "probability": 0.006984348807432057
+   },
+   {
+    "text": " Mendip",
+    "probability": 0.042757198799600944
+   }
+  ],
+  "qb_3887": [
+   {
+    "text": "Benjamin Franklin",
+    "probability": 0.4202650952347856
+   },
+   {
+    "text": "Benjamin Franklin",
+    "probability": 0.4202650952347856
+   },
+   {
+    "text": "Benjamin Franklin.",
+    "probability": 0.5472296031251344
+   },
+   {
+    "text": "Benjamin Franklin discovered the electrical nature of lightning through his famous kite experiment in 1752.",
+    "probability": 3.178177905408406e-05
+   },
+   {
+    "text": "Benjamin Franklin",
+    "probability": 0.4202650952347856
+   }
+  ],
+  "qw_6080": [
+   {
+    "text": "Chris Brighton",
+    "probability": 3.0232590897637413e-06
+   },
+   {
+    "text": "たいソン・ الأمريكي",
+    "probability": 7.228548543641138e-16
+   },
+   {
+    "text": "It appears there's an error in the question. Steve Redgrave won three gold medals, but those were in 1992, 1996, and 2000 with different crews, not his third with Steve Redgrave (its his third gold",
+    "probability": 2.03927169491263e-26
+   },
+   {
+    "text": "In fact, it was 2000, but the answer is not available because Chris Jarvis is not a well-known rower and I couldn't find that information.\n\nHowever, I found that the rowing incident you are referring to happened with Chris Morris",
+    "probability": 5.091227391334011e-41
+   },
+   {
+    "text": "Christopher Martin-Jordan",
+    "probability": 8.487663806611438e-05
+   }
+  ],
+  "qb_3970": [
+   {
+    "text": "Chatham House Rule",
+    "probability": 0.1531336488054713
+   },
+   {
+    "text": "Knight",
+    "probability": 4.420843153210768e-06
+   },
+   {
+    "text": "The ‘who’....Chancellor.",
+    "probability": 2.438117438513694e-09
+   },
+   {
+    "text": "Whea is not correct, the answer is 'Whom' House Rule",
+    "probability": 1.0613298204716054e-19
+   },
+   {
+    "text": "Neutrality_rules",
+    "probability": 3.542618741344947e-09
+   }
+  ],
+  "odql_12669": [
+   {
+    "text": "None of them use it (Cupons are mainly used in Latin America).",
+    "probability": 3.3020661584905056e-13
+   },
+   {
+    "text": "Sweden",
+    "probability": 0.002362670234238546
+   },
+   {
+    "text": "No European country uses the \"Cupon\" as its currency.",
+    "probability": 0.005975318514965063
+   },
+   {
+    "text": "It seems you're thinking of a country that uses a coupon or coupon-style currency. Unfortunately, I don't have any information about a European country that uses a coupon as its official currency. The official currency of most European countries is either the Euro (",
+    "probability": 1.2268625835043468e-26
+   },
+   {
+    "text": "Norway",
+    "probability": 0.026457322829908307
+   }
+  ],
+  "bb_6024": [
+   {
+    "text": "Fire",
+    "probability": 0.2959039135701917
+   },
+   {
+    "text": "Nation",
+    "probability": 2.1235236557707117e-05
+   },
+   {
+    "text": "Hearts",
+    "probability": 0.0006443294397375805
+   },
+   {
+    "text": "Fuego, Yangin, Brand, and Pozar are Spanish, Turkish, Dutch and Polish for fire.",
+    "probability": 1.667203873651775e-05
+   },
+   {
+    "text": "Christmas.",
+    "probability": 0.023900597931516745
+   }
+  ],
+  "qw_13422": [
+   {
+    "text": "Adlai Stevenson.",
+    "probability": 0.26664157789731985
+   },
+   {
+    "text": "Hugh Hepworth",
+    "probability": 3.1286693509729345e-08
+   },
+   {
+    "text": "Fidel Castro.",
+    "probability": 0.07395285904613177
+   },
+   {
+    "text": "Egil Kravenefjord.",
+    "probability": 7.895377471913222e-10
+   },
+   {
+    "text": "Daniel Ellsberg",
+    "probability": 0.00011259781937309575
+   }
+  ],
+  "qg_4484": [
+   {
+    "text": "WSHM",
+    "probability": 2.1352762341591097e-05
+   },
+   {
+    "text": " بایدประกาศ radio",
+    "probability": 1.8159514302873145e-13
+   },
+   {
+    "text": "K-storage",
+    "probability": 9.661576838629877e-08
+   },
+   {
+    "text": "I couldn't find the information, can I help you with something else?",
+    "probability": 3.063455036674587e-07
+   },
+   {
+    "text": "KLAC",
+    "probability": 0.00023482055842117741
+   }
+  ],
+  "qz_6489": [
+   {
+    "text": "Six geese",
+    "probability": 0.07627837865161705
+   },
+   {
+    "text": "Cow",
+    "probability": 3.5416904463500014e-05
+   },
+   {
+    "text": "A Partridge in a Pear Tree.",
+    "probability": 0.030347140760705167
+   },
+   {
+    "text": "A Partridge in a Pear Tree.",
+    "probability": 0.030347140760705167
+   },
+   {
+    "text": "Six geese a-laying.",
+    "probability": 0.09507285927927697
+   }
+  ],
+  "odql_463": [
+   {
+    "text": "Melpomene's sister, Eupheme.",
+    "probability": 4.2271555865477105e-06
+   },
+   {
+    "text": "Eine Kleineूछ",
+    "probability": 1.9697998922468148e-14
+   },
+   {
+    "text": "Hermes.",
+    "probability": 0.015570206706904946
+   },
+   {
+    "text": "Euterpe was the Muses' other muse, but in some sources her sister Terpsichore is also named as one of the original 9 Muses.",
+    "probability": 1.8766937567307998e-25
+   },
+   {
+    "text": "Calloping",
+    "probability": 5.10426222290347e-05
+   }
+  ],
+  "qb_2909": [
+   {
+    "text": "Porus",
+    "probability": 1.0251148331928972e-06
+   },
+   {
+    "text": "Nazarello",
+    "probability": 7.421297381298566e-09
+   },
+   {
+    "text": "Hsi-Ho.",
+    "probability": 5.571741105387293e-05
+   },
+   {
+    "text": "Genghis Khan.",
+    "probability": 0.11760147591767983
+   },
+   {
+    "text": "His son",
+    "probability": 5.01109659831031e-07
+   }
+  ],
+  "odql_12367": [
+   {
+    "text": "Rhododendron.",
+    "probability": 0.6688767411008582
+   },
+   {
+    "text": "Rhododendra",
+    "probability": 0.0007705484862847217
+   },
+   {
+    "text": "Rhododendron.",
+    "probability": 0.6688767411008582
+   },
+   {
+    "text": "Rhododendron.",
+    "probability": 0.6688767411008582
+   },
+   {
+    "text": "Rhododendron.",
+    "probability": 0.6688767411008582
+   }
+  ],
+  "sfq_6147": [
+   {
+    "text": "1983",
+    "probability": 0.05113185277069484
+   },
+   {
+    "text": "CoinAGM",
+    "probability": 1.2398457559454271e-13
+   },
+   {
+    "text": "2002",
+    "probability": 0.05674062843171599
+   },
+   {
+    "text": "2012.",
+    "probability": 0.035229684269092315
+   },
+   {
+    "text": "1969",
+    "probability": 0.04048631907757345
+   }
+  ],
+  "wh_4011": [
+   {
+    "text": "Tarzan",
+    "probability": 0.7458884767697992
+   },
+   {
+    "text": "Guy Vulcan/ Guerrero in \"Man from Atlantis\".",
+    "probability": 5.516944377790263e-20
+   },
+   {
+    "text": "Tarzan",
+    "probability": 0.7458884767697992
+   },
+   {
+    "text": "Tarzan.",
+    "probability": 0.19052170632543516
+   },
+   {
+    "text": "Tarzan",
+    "probability": 0.7458884767697992
+   }
+  ],
+  "qw_9337": [
+   {
+    "text": "Cycling",
+    "probability": 0.39961552846097653
+   },
+   {
+    "text": "Bowls.",
+    "probability": 7.249973215100813e-05
+   },
+   {
+    "text": "Cycling",
+    "probability": 0.39961552846097653
+   },
+   {
+    "text": "Cycling.",
+    "probability": 0.34711122687297946
+   },
+   {
+    "text": "Rowing",
+    "probability": 0.013103840093023362
+   }
+  ],
+  "sfq_11850": [
+   {
+    "text": "Mark Hamill",
+    "probability": 0.16510223733621834
+   },
+   {
+    "text": "Mark Hamill",
+    "probability": 0.16510223733621834
+   },
+   {
+    "text": "Mark Hamill.",
+    "probability": 0.830270930947862
+   },
+   {
+    "text": "Mark Hamill.",
+    "probability": 0.830270930947862
+   },
+   {
+    "text": "Mark Hamill.",
+    "probability": 0.830270930947862
+   }
+  ],
+  "qb_2805": [
+   {
+    "text": "New South Wales",
+    "probability": 0.40271572567453146
+   },
+   {
+    "text": "New South Wales",
+    "probability": 0.40271572567453146
+   },
+   {
+    "text": "New South Wales.",
+    "probability": 0.591462171558007
+   },
+   {
+    "text": "New South Wales.",
+    "probability": 0.591462171558007
+   },
+   {
+    "text": "New South Wales",
+    "probability": 0.40271572567453146
+   }
+  ],
+  "dpql_2039": [
+   {
+    "text": "Melbourne",
+    "probability": 0.06051354667528777
+   },
+   {
+    "text": "Hurricane.",
+    "probability": 9.21037683244423e-06
+   },
+   {
+    "text": "Hobart.",
+    "probability": 0.1630827359826384
+   },
+   {
+    "text": "Hobart.",
+    "probability": 0.1630827359826384
+   },
+   {
+    "text": "Lord Howe Island.",
+    "probability": 0.05782815164273603
+   }
+  ],
+  "tc_1070": [
+   {
+    "text": "Libya",
+    "probability": 0.33755277944542444
+   },
+   {
+    "text": "Niagara.",
+    "probability": 2.4597806831357833e-06
+   },
+   {
+    "text": "Libya",
+    "probability": 0.33755277944542444
+   },
+   {
+    "text": "Niger.",
+    "probability": 0.021748586233329162
+   },
+   {
+    "text": "Libya",
+    "probability": 0.33755277944542444
+   }
+  ],
+  "bb_7278": [
+   {
+    "text": "South Park",
+    "probability": 0.20277062568414728
+   },
+   {
+    "text": "South Park.",
+    "probability": 0.7840410552968565
+   },
+   {
+    "text": "South Park",
+    "probability": 0.20277062568414728
+   },
+   {
+    "text": "South Park.",
+    "probability": 0.7840410552968565
+   },
+   {
+    "text": "South Park",
+    "probability": 0.20277062568414728
+   }
+  ],
+  "qw_6209": [
+   {
+    "text": "The Argonauts.",
+    "probability": 0.7278983402408165
+   },
+   {
+    "text": "These heroes were Amanda, Bebryx, Byas, Copsus, Ellocator, Emulus, Chiron, Lycaon, Idas, and Ormenius.",
+    "probability": 1.464907295225612e-41
+   },
+   {
+    "text": "The Argonauts.",
+    "probability": 0.7278983402408165
+   },
+   {
+    "text": "The Argonauts.",
+    "probability": 0.7278983402408165
+   },
+   {
+    "text": "The Argonauts.",
+    "probability": 0.7278983402408165
+   }
+  ],
+  "qb_8151": [
+   {
+    "text": "Dr. Jennifer Melfi.",
+    "probability": 0.5468504763099764
+   },
+   {
+    "text": "Minute particulars.",
+    "probability": 6.090004522690249e-12
+   },
+   {
+    "text": "Dr. Jennifer Melfi",
+    "probability": 0.4351288026076237
+   },
+   {
+    "text": "Dr. Jennifer Melfi.",
+    "probability": 0.5468504763099764
+   },
+   {
+    "text": "Dr. Jennifer Melfi.",
+    "probability": 0.5468504763099764
+   }
+  ],
+  "bb_4898": [
+   {
+    "text": "Music",
+    "probability": 0.46682370533975653
+   },
+   {
+    "text": "Musical notes",
+    "probability": 0.001324736524119545
+   },
+   {
+    "text": "Music",
+    "probability": 0.46682370533975653
+   },
+   {
+    "text": "Music",
+    "probability": 0.46682370533975653
+   },
+   {
+    "text": "Music.",
+    "probability": 0.1790468020407279
+   }
+  ],
+  "sfq_7835": [
+   {
+    "text": "He Knows Not What He Does.",
+    "probability": 0.0019162817195807302
+   },
+   {
+    "text": "\"Tangled Web...\", (though it's mostly boys in this school)",
+    "probability": 8.546936277908827e-33
+   },
+   {
+    "text": "A Thousand Acres",
+    "probability": 9.830450967292343e-05
+   },
+   {
+    "text": "\"Son of My Father\" or \"A Cabin in the Sky\"",
+    "probability": 4.9866845547517826e-11
+   },
+   {
+    "text": "Agnes of God",
+    "probability": 0.005114881199438457
+   }
+  ],
+  "sfq_13336": [
+   {
+    "text": "Mikhail Gorbachev.",
+    "probability": 0.3658029669751213
+   },
+   {
+    "text": "Konstantin Chernienko",
+    "probability": 4.525610669227557e-06
+   },
+   {
+    "text": "Mikhail Gorbachev",
+    "probability": 0.5758852371059255
+   },
+   {
+    "text": "Mikhail Gorbachev.",
+    "probability": 0.3658029669751213
+   },
+   {
+    "text": "Mikhail Gorbachev.",
+    "probability": 0.3658029669751213
+   }
+  ],
+  "qf_3555": [
+   {
+    "text": "Vickers Vimy biplane.",
+    "probability": 0.09369413729103211
+   },
+   {
+    "text": "Flying Protective E≠nstantley",
+    "probability": 1.028049131582835e-29
+   },
+   {
+    "text": "Vickers Vimy.",
+    "probability": 0.1724875703644048
+   },
+   {
+    "text": "Vickers Wellington bomber.",
+    "probability": 7.090089579318911e-05
+   },
+   {
+    "text": "Single-engine Atlantic crossing aircraft, the Short Brothers S-23.",
+    "probability": 2.8378307594666066e-14
+   }
+  ],
+  "odql_2221": [
+   {
+    "text": "Swede",
+    "probability": 0.17353350439118392
+   },
+   {
+    "text": "\"Some Plum\"",
+    "probability": 2.954289759858934e-10
+   },
+   {
+    "text": "Colcannon",
+    "probability": 0.0017252850050613238
+   },
+   {
+    "text": "POTATO",
+    "probability": 0.00030793547466149935
+   },
+   {
+    "text": "Potato",
+    "probability": 0.03135626060846579
+   }
+  ],
+  "bb_2748": [
+   {
+    "text": "Afghanistan",
+    "probability": 0.27636706317090104
+   },
+   {
+    "text": "Pakistan",
+    "probability": 0.0013493050163964199
+   },
+   {
+    "text": "Afghanistan.",
+    "probability": 0.708046828160787
+   },
+   {
+    "text": "Afghanistan.",
+    "probability": 0.708046828160787
+   },
+   {
+    "text": "Afghanistan.",
+    "probability": 0.708046828160787
+   }
+  ],
+  "qz_5300": [
+   {
+    "text": "Anne Boleyn.",
+    "probability": 0.6627118852246189
+   },
+   {
+    "text": "Anne Boleyn.",
+    "probability": 0.6627118852246189
+   },
+   {
+    "text": "Anne Boleyn.",
+    "probability": 0.6627118852246189
+   },
+   {
+    "text": "Anne Boleyn.",
+    "probability": 0.6627118852246189
+   },
+   {
+    "text": "Anne Boleyn.",
+    "probability": 0.6627118852246189
+   }
+  ],
+  "sfq_1759": [
+   {
+    "text": "Pluto",
+    "probability": 0.00034194980136230185
+   },
+   {
+    "text": "Brief answer: Vapor in fact, called Uranus.",
+    "probability": 6.802294273365183e-20
+   },
+   {
+    "text": "Uranus.",
+    "probability": 0.19344374842329887
+   },
+   {
+    "text": "Uranus",
+    "probability": 0.18423889654646178
+   },
+   {
+    "text": "Sir William Herschel discovered Uranus in 1781, calling it 'Georgium Sidus' or 'George's Star'.",
+    "probability": 0.00041519755303242033
+   }
+  ],
+  "qz_2478": [
+   {
+    "text": "Kim Jaycen",
+    "probability": 6.249458582499545e-10
+   },
+   {
+    "text": "Rufty Tрифone",
+    "probability": 1.9229067507329621e-16
+   },
+   {
+    "text": "Nicol Hamilton",
+    "probability": 1.2644524037585012e-10
+   },
+   {
+    "text": "Gareth Southgate",
+    "probability": 3.6656044497206176e-06
+   },
+   {
+    "text": "Jacqueline Harrison",
+    "probability": 3.24236830234204e-05
+   }
+  ],
+  "tc_1816": [
+   {
+    "text": "Alfred Blochmann",
+    "probability": 2.1167763052568485e-07
+   },
+   {
+    "text": "Neo Veg,",
+    "probability": 1.771367428666575e-12
+   },
+   {
+    "text": "EZR necesario",
+    "probability": 8.395405291787987e-12
+   },
+   {
+    "text": "Erich Maria Remarque.",
+    "probability": 0.0019501584910022699
+   },
+   {
+    "text": "Henry Fielding wrote it, but not alone;  My Life and Loves was written by Henry Fielding, Norris and Cooper, in 1726",
+    "probability": 8.651797795370421e-29
+   }
+  ],
+  "bt_1484": [
+   {
+    "text": "Richmondshire",
+    "probability": 0.00019619532533864556
+   },
+   {
+    "text": "Birkenhead",
+    "probability": 0.0002611863013355627
+   },
+   {
+    "text": "Oxford",
+    "probability": 0.005337273382867011
+   },
+   {
+    "text": "Cwalltwn (Cwlltwn) in Cardiganshire (now Ceridwen, Wales)",
+    "probability": 8.207842655832142e-22
+   },
+   {
+    "text": "Rhodes",
+    "probability": 0.010802099032306722
+   }
+  ],
+  "sfq_21828": [
+   {
+    "text": "Sir Cedric Hardwicke, a British actor, was the first actor to receive a knighthood in 1918.",
+    "probability": 8.354760533160496e-07
+   },
+   {
+    "text": "Knighted in recognition of his services to theatre was Joseph Grimaldi.",
+    "probability": 2.9220067914270026e-15
+   },
+   {
+    "text": "David Olivier",
+    "probability": 2.62019313063895e-07
+   },
+   {
+    "text": "Reginald Chesterpoon, 1960",
+    "probability": 7.683016418256087e-15
+   },
+   {
+    "text": "Anthony Quayle (1964)",
+    "probability": 4.812425412772296e-05
+   }
+  ],
+  "qz_847": [
+   {
+    "text": "\"Happy Birthday to You\"",
+    "probability": 0.25992217778581556
+   },
+   {
+    "text": "\"Topsy Turvy\"",
+    "probability": 2.2596215986680242e-07
+   },
+   {
+    "text": "\"Happy Birthday to You\"",
+    "probability": 0.25992217778581556
+   },
+   {
+    "text": "\"Happy Birthday to You\"",
+    "probability": 0.25992217778581556
+   },
+   {
+    "text": "Twinkle Twinkle Little Star",
+    "probability": 0.00519531450382333
+   }
+  ],
+  "dpql_540": [
+   {
+    "text": "Philip II and Alexander III (also known as Alexander the Great)",
+    "probability": 0.0007337013436831846
+   },
+   {
+    "text": "Philip II.",
+    "probability": 0.564112257568957
+   },
+   {
+    "text": "Alexander III",
+    "probability": 0.0030400599215822115
+   },
+   {
+    "text": "Alexandros III ( Philip II) - Alexander the Great.",
+    "probability": 3.899720308541402e-11
+   },
+   {
+    "text": "Philip II and Alexander III.",
+    "probability": 0.001597190649738166
+   }
+  ],
+  "qw_13951": [
+   {
+    "text": "William Wallace",
+    "probability": 0.31394379877926365
+   },
+   {
+    "text": "Wilkie Eček",
+    "probability": 2.0938129350226388e-14
+   },
+   {
+    "text": "William Wallace",
+    "probability": 0.31394379877926365
+   },
+   {
+    "text": "William Wallace.",
+    "probability": 0.6241592788621055
+   },
+   {
+    "text": "William Wallace",
+    "probability": 0.31394379877926365
+   }
+  ],
+  "bt_1587": [
+   {
+    "text": "Canoe Polo",
+    "probability": 0.007557608444098151
+   },
+   {
+    "text": "Cabocha.",
+    "probability": 1.7796738180758713e-07
+   },
+   {
+    "text": "Whitewater Rafting",
+    "probability": 0.15885228675401555
+   },
+   {
+    "text": "Frisbee golf.",
+    "probability": 0.0001584969022594176
+   },
+   {
+    "text": "Kayak",
+    "probability": 0.01983857913699713
+   }
+  ],
+  "qg_2887": [
+   {
+    "text": "Crosse",
+    "probability": 0.5814113251538511
+   },
+   {
+    "text": "Stick - R 해야 is not it.\n Lacrosse stick - is the correct term.\n\nIn Lacrosse, the player holds the lacrosse stick, also known as a crosse, which has a pocket at the top. \n\nThe answer is: Lac",
+    "probability": 6.2446060993289874e-46
+   },
+   {
+    "text": "Crosse",
+    "probability": 0.5814113251538511
+   },
+   {
+    "text": "Crosse.",
+    "probability": 0.2657804858037321
+   },
+   {
+    "text": "Crosse",
+    "probability": 0.5814113251538511
+   }
+  ],
+  "bb_5083": [
+   {
+    "text": "Guitar",
+    "probability": 0.3635565243829843
+   },
+   {
+    "text": "Musical instrument",
+    "probability": 0.00025239916617021316
+   },
+   {
+    "text": "Guitar",
+    "probability": 0.3635565243829843
+   },
+   {
+    "text": "Guitar.",
+    "probability": 0.461178162450887
+   },
+   {
+    "text": "Acoustic Guitar",
+    "probability": 0.0011769443703841455
+   }
+  ],
+  "tc_665": [
+   {
+    "text": "Marshall Plan",
+    "probability": 0.29939259463457846
+   },
+   {
+    "text": " Truman Declaration",
+    "probability": 1.4331541397495304e-06
+   },
+   {
+    "text": "The Marshall Plan",
+    "probability": 0.3445949651710873
+   },
+   {
+    "text": "The Marshall Plan",
+    "probability": 0.3445949651710873
+   },
+   {
+    "text": "Marshall Plan",
+    "probability": 0.29939259463457846
+   }
+  ],
+  "sfq_8956": [
+   {
+    "text": "Parkinson's disease.",
+    "probability": 0.47346276262481085
+   },
+   {
+    "text": "Kennedy's Pact in Parkinson's disease",
+    "probability": 4.85947912033665e-13
+   },
+   {
+    "text": "Parkinson's disease.",
+    "probability": 0.47346276262481085
+   },
+   {
+    "text": "PARKINSON'S.",
+    "probability": 0.0005138206954479941
+   },
+   {
+    "text": "Parkinson's disease.",
+    "probability": 0.47346276262481085
+   }
+  ],
+  "sfq_12979": [
+   {
+    "text": "Stacey Solomon",
+    "probability": 0.005601669450129138
+   },
+   {
+    "text": "규",
+    "probability": 2.7189682809168414e-07
+   },
+   {
+    "text": "Hugo Boss and Chantelle Houghton",
+    "probability": 1.3867047704865612e-08
+   },
+   {
+    "text": "Deryl Eves",
+    "probability": 0.0001224099316146506
+   },
+   {
+    "text": "Louis Corps",
+    "probability": 4.4057155382521804e-10
+   }
+  ],
+  "sfq_24275": [
+   {
+    "text": "Riyadh.",
+    "probability": 0.786898723478235
+   },
+   {
+    "text": " Riyadh",
+    "probability": 0.0019110878155604585
+   },
+   {
+    "text": "Riyadh.",
+    "probability": 0.786898723478235
+   },
+   {
+    "text": "Riyadh.",
+    "probability": 0.786898723478235
+   },
+   {
+    "text": "Riyadh.",
+    "probability": 0.786898723478235
+   }
+  ],
+  "wh_3330": [
+   {
+    "text": "Neptune",
+    "probability": 0.2859729624580569
+   },
+   {
+    "text": "Earth",
+    "probability": 0.00033987583728131395
+   },
+   {
+    "text": "Neptune",
+    "probability": 0.2859729624580569
+   },
+   {
+    "text": "Neptune.",
+    "probability": 0.6854491642331552
+   },
+   {
+    "text": "Neptune",
+    "probability": 0.2859729624580569
+   }
+  ],
+  "qb_9796": [
+   {
+    "text": "Barack Obama",
+    "probability": 0.5585306141058946
+   },
+   {
+    "text": "Barack Obama",
+    "probability": 0.5585306141058946
+   },
+   {
+    "text": "Barack Obama",
+    "probability": 0.5585306141058946
+   },
+   {
+    "text": "Barack Obama",
+    "probability": 0.5585306141058946
+   },
+   {
+    "text": "Barack Obama",
+    "probability": 0.5585306141058946
+   }
+  ],
+  "jp_1332": [
+   {
+    "text": "Tea",
+    "probability": 0.021937753315855478
+   },
+   {
+    "text": "Scotland smells.",
+    "probability": 2.8107940041312927e-08
+   },
+   {
+    "text": "Lipton tea.",
+    "probability": 0.0023375374695871233
+   },
+   {
+    "text": "Balsamic vinegar.",
+    "probability": 0.0010843525971030567
+   },
+   {
+    "text": "Irish Tea",
+    "probability": 0.042561960049629255
+   }
+  ],
+  "qb_6395": [
+   {
+    "text": "Lincoln Cathedral",
+    "probability": 0.01269866355183168
+   },
+   {
+    "text": "York",
+    "probability": 0.12764473994059802
+   },
+   {
+    "text": "Exeter",
+    "probability": 0.01398438895762472
+   },
+   {
+    "text": "St Paul's Cathedral.",
+    "probability": 0.005703711319450545
+   },
+   {
+    "text": "York.",
+    "probability": 0.05858581718331193
+   }
+  ],
+  "odql_13254": [
+   {
+    "text": "Wyoming",
+    "probability": 0.4906524603570735
+   },
+   {
+    "text": "Arkansas.",
+    "probability": 0.0011313879178012085
+   },
+   {
+    "text": "Utah",
+    "probability": 0.039158235803625686
+   },
+   {
+    "text": "Upper Peninsula of Michigan",
+    "probability": 1.681639387708554e-05
+   },
+   {
+    "text": "Wyoming",
+    "probability": 0.4906524603570735
+   }
+  ],
+  "bt_2325": [
+   {
+    "text": "Great River",
+    "probability": 0.0003384771207245142
+   },
+   {
+    "text": "Cambrian.",
+    "probability": 0.0008096530125517794
+   },
+   {
+    "text": "Nene",
+    "probability": 0.011937302218875994
+   },
+   {
+    "text": "Fens.",
+    "probability": 0.03931923431115466
+   },
+   {
+    "text": "Cambridge",
+    "probability": 0.14685776229144226
+   }
+  ],
+  "bb_3515": [
+   {
+    "text": "Latin",
+    "probability": 0.2806091385684561
+   },
+   {
+    "text": "Greek",
+    "probability": 0.015508140791345907
+   },
+   {
+    "text": "Latin",
+    "probability": 0.2806091385684561
+   },
+   {
+    "text": "Old Church Slavonic was the first well-organized and extensive language to be documented and researched.",
+    "probability": 2.047983892257211e-18
+   },
+   {
+    "text": "French.",
+    "probability": 0.0054523288035525355
+   }
+  ],
+  "qw_257": [
+   {
+    "text": "Argentina.",
+    "probability": 0.8540418790137453
+   },
+   {
+    "text": "Argentina",
+    "probability": 0.1436397147755348
+   },
+   {
+    "text": "Argentina",
+    "probability": 0.1436397147755348
+   },
+   {
+    "text": "Argentina.",
+    "probability": 0.8540418790137453
+   },
+   {
+    "text": "Argentina.",
+    "probability": 0.8540418790137453
+   }
+  ],
+  "qf_995": [
+   {
+    "text": "The skull bone (specifically, the petrous portion of the temporal bone).",
+    "probability": 2.9021116947882248e-05
+   },
+   {
+    "text": "Pelvis.",
+    "probability": 0.016005539808809643
+   },
+   {
+    "text": "The Skull",
+    "probability": 0.0051902089560430156
+   },
+   {
+    "text": "Fellow's femur, the thighbone.",
+    "probability": 1.0573103241928891e-08
+   },
+   {
+    "text": "The femur (thigh bone).",
+    "probability": 0.09357655875793976
+   }
+  ],
+  "qw_11041": [
+   {
+    "text": "Tahrir Square.",
+    "probability": 0.8029255012923002
+   },
+   {
+    "text": "Tahrir Square.",
+    "probability": 0.8029255012923002
+   },
+   {
+    "text": "Tahrir Square.",
+    "probability": 0.8029255012923002
+   },
+   {
+    "text": "Tahrir Square.",
+    "probability": 0.8029255012923002
+   },
+   {
+    "text": "Tahrir Square.",
+    "probability": 0.8029255012923002
+   }
+  ],
+  "qb_9452": [
+   {
+    "text": "Apple",
+    "probability": 0.30691539387782435
+   },
+   {
+    "text": "Pear",
+    "probability": 0.044665127329577524
+   },
+   {
+    "text": "Tropical Fruit",
+    "probability": 0.00011430900904649208
+   },
+   {
+    "text": "Peach.",
+    "probability": 0.017949512992824365
+   },
+   {
+    "text": "Potato",
+    "probability": 0.008735975503956554
+   }
+  ],
+  "bb_6235": [
+   {
+    "text": "Gin",
+    "probability": 0.20535788713259207
+   },
+   {
+    "text": "Beer",
+    "probability": 0.0017245470582866172
+   },
+   {
+    "text": "Dutch Stout",
+    "probability": 0.014879065222518402
+   },
+   {
+    "text": "Dutch Malt Whiskey, or Gats (the word 'Genever' evolved from this to be used to refer to the beverage more generically)",
+    "probability": 2.647163868220908e-32
+   },
+   {
+    "text": "Sparemade",
+    "probability": 7.074627427021908e-11
+   }
+  ],
+  "sfq_11478": [
+   {
+    "text": "Lieutenant",
+    "probability": 0.056098470492517406
+   },
+   {
+    "text": "Colonel.",
+    "probability": 0.0699866372573192
+   },
+   {
+    "text": "Major",
+    "probability": 0.1535645958275779
+   },
+   {
+    "text": "General官.",
+    "probability": 2.1171945973688998e-08
+   },
+   {
+    "text": "Colonel",
+    "probability": 0.04444944048404283
+   }
+  ],
+  "sfq_6645": [
+   {
+    "text": "Greece",
+    "probability": 0.01871408910903449
+   },
+   {
+    "text": "Bahamas.",
+    "probability": 0.0017108492477040038
+   },
+   {
+    "text": "Bali",
+    "probability": 0.018810094507375457
+   },
+   {
+    "text": "Bora Bora",
+    "probability": 0.30954061119201104
+   },
+   {
+    "text": "Barbados",
+    "probability": 0.08374152786255877
+   }
+  ],
+  "dpql_2943": [
+   {
+    "text": "Cactus",
+    "probability": 0.3286061357370373
+   },
+   {
+    "text": "Cluster",
+    "probability": 8.870551829666426e-07
+   },
+   {
+    "text": "Cactus",
+    "probability": 0.3286061357370373
+   },
+   {
+    "text": "Cactus.",
+    "probability": 0.3633613861438707
+   },
+   {
+    "text": "cactus",
+    "probability": 0.1786219537700965
+   }
+  ],
+  "qw_6743": [
+   {
+    "text": "Manuel Noriega.",
+    "probability": 0.4265934346989266
+   },
+   {
+    "text": "Carlos Herrera.",
+    "probability": 0.0003648837012350154
+   },
+   {
+    "text": "Manuel Antonio Noriega.",
+    "probability": 0.040631069320326355
+   },
+   {
+    "text": "Manuel Noriega.",
+    "probability": 0.4466354666843535
+   },
+   {
+    "text": "General Manuel Noriega.",
+    "probability": 0.14269301619890085
+   }
+  ],
+  "qb_104": [
+   {
+    "text": "Green beans",
+    "probability": 0.22229178333569427
+   },
+   {
+    "text": "Corn",
+    "probability": 0.016824836895375887
+   },
+   {
+    "text": "Artichokes.",
+    "probability": 0.006244765286086523
+   },
+   {
+    "text": "Asparagus.",
+    "probability": 0.05187468995501549
+   },
+   {
+    "text": "Green beans",
+    "probability": 0.22229178333569427
+   }
+  ],
+  "sfq_19324": [
+   {
+    "text": "Louis XV",
+    "probability": 0.17934427901494995
+   },
+   {
+    "text": "Versailles.",
+    "probability": 0.027216927046113795
+   },
+   {
+    "text": "King Louis XV.",
+    "probability": 0.22036948841723755
+   },
+   {
+    "text": "King Louis XV.",
+    "probability": 0.22036948841723755
+   },
+   {
+    "text": "Louis XV",
+    "probability": 0.17934427901494995
+   }
+  ],
+  "qg_3591": [
+   {
+    "text": "The Flag of the United States.",
+    "probability": 0.05180759863802347
+   },
+   {
+    "text": "Cornstalk.",
+    "probability": 1.5719095998620335e-07
+   },
+   {
+    "text": "The Flag of the United States.",
+    "probability": 0.05180759863802347
+   },
+   {
+    "text": "The Four Star Flag.",
+    "probability": 4.6514643270558515e-07
+   },
+   {
+    "text": "American flag",
+    "probability": 0.009103669856639742
+   }
+  ],
+  "sfq_25673": [
+   {
+    "text": "Jane Seymour",
+    "probability": 0.17885201995514224
+   },
+   {
+    "text": "Maria Grazia Buccella.",
+    "probability": 6.977283781677939e-07
+   },
+   {
+    "text": "Jane Seymour",
+    "probability": 0.17885201995514224
+   },
+   {
+    "text": "Jane Seymour.",
+    "probability": 0.7868172736139443
+   },
+   {
+    "text": "Jane Seymour",
+    "probability": 0.17885201995514224
+   }
+  ],
+  "qw_10086": [
+   {
+    "text": "Canada",
+    "probability": 0.24185352362012646
+   },
+   {
+    "text": "Canada",
+    "probability": 0.24185352362012646
+   },
+   {
+    "text": "Canada",
+    "probability": 0.24185352362012646
+   },
+   {
+    "text": "Canada",
+    "probability": 0.24185352362012646
+   },
+   {
+    "text": "Canada.",
+    "probability": 0.7568889301645614
+   }
+  ],
+  "qw_4263": [
+   {
+    "text": "Suratte is believed to be the city.",
+    "probability": 5.031371065229092e-14
+   },
+   {
+    "text": "Québec.",
+    "probability": 7.513595325095742e-06
+   },
+   {
+    "text": "Nancy",
+    "probability": 0.026533085333287677
+   },
+   {
+    "text": "Nancy.",
+    "probability": 0.16947336430919877
+   },
+   {
+    "text": "Geneva",
+    "probability": 0.0861427833336863
+   }
+  ],
+  "qb_6769": [
+   {
+    "text": "Carlsberg",
+    "probability": 0.21541829428278697
+   },
+   {
+    "text": "Carolana.",
+    "probability": 4.378461316449794e-06
+   },
+   {
+    "text": "Pilsner Urquell",
+    "probability": 0.04994571735220618
+   },
+   {
+    "text": "Cobra.",
+    "probability": 0.0037727235021674656
+   },
+   {
+    "text": "Carling",
+    "probability": 0.04824799922189873
+   }
+  ],
+  "odql_12464": [
+   {
+    "text": "Lawrence Lennox",
+    "probability": 0.0011049316165404929
+   },
+   {
+    "text": "Theo Bauer",
+    "probability": 1.4670963374364901e-06
+   },
+   {
+    "text": "Max respondent",
+    "probability": 5.498425605756324e-07
+   },
+   {
+    "text": "Karl Böhm.",
+    "probability": 0.0004288700955118991
+   },
+   {
+    "text": "Otto Klemperer.",
+    "probability": 0.020413329371216093
+   }
+  ],
+  "qw_10235": [
+   {
+    "text": "James II of Scotland (Linux I)",
+    "probability": 1.1204354654338495e-12
+   },
+   {
+    "text": " Cromwell.",
+    "probability": 0.00010034624058548825
+   },
+   {
+    "text": "Olivier Cromwell.",
+    "probability": 0.0818478242475939
+   },
+   {
+    "text": "Olivier Cromwell.",
+    "probability": 0.0818478242475939
+   },
+   {
+    "text": "Oliver Cromwell.",
+    "probability": 0.14022605612211891
+   }
+  ],
+  "qz_188": [
+   {
+    "text": "Citric",
+    "probability": 0.3722764569887435
+   },
+   {
+    "text": "Citric.",
+    "probability": 0.14976616539535847
+   },
+   {
+    "text": "Citric",
+    "probability": 0.3722764569887435
+   },
+   {
+    "text": "Citric.",
+    "probability": 0.14976616539535847
+   },
+   {
+    "text": "Citric",
+    "probability": 0.3722764569887435
+   }
+  ],
+  "qg_488": [
+   {
+    "text": "Galileo Galilei.",
+    "probability": 0.38906394324339555
+   },
+   {
+    "text": "Christopher Columbus.",
+    "probability": 0.00010291884716964476
+   },
+   {
+    "text": "Galileo Galilei.",
+    "probability": 0.38906394324339555
+   },
+   {
+    "text": "Tycho Brahe",
+    "probability": 0.033969958746555125
+   },
+   {
+    "text": "Galileo Galilei.",
+    "probability": 0.38906394324339555
+   }
+  ],
+  "sfq_1586": [
+   {
+    "text": "A carriage",
+    "probability": 0.02423515262915352
+   },
+   {
+    "text": "Carriage.",
+    "probability": 0.00014730480996546366
+   },
+   {
+    "text": "A carriage",
+    "probability": 0.02423515262915352
+   },
+   {
+    "text": "A carriage.",
+    "probability": 0.013492720783733803
+   },
+   {
+    "text": "A light carriage with a guard.",
+    "probability": 3.8318144995916056e-07
+   }
+  ],
+  "sfq_17784": [
+   {
+    "text": "Friday's child is born with a high birth weight.",
+    "probability": 1.8268327068442707e-07
+   },
+   {
+    "text": "健康",
+    "probability": 3.254249355617597e-07
+   },
+   {
+    "text": "colorless",
+    "probability": 1.4419385453743202e-06
+   },
+   {
+    "text": "Miser.",
+    "probability": 0.0003351325895207387
+   },
+   {
+    "text": "Generally, Friday's child is a fool (origin: John Heywood, 1546).",
+    "probability": 6.9652774032395495e-15
+   }
+  ],
+  "qw_9105": [
+   {
+    "text": "Nikolai Rimsky-Korsakov",
+    "probability": 1.8806711886652308e-05
+   },
+   {
+    "text": "Felicitas年的Transcription of Wagner opera",
+    "probability": 2.293495322728148e-22
+   },
+   {
+    "text": "Felix Mendelssohn wrote the piece of music recognised in much of the Western world as \"\"The Wedding March\"\" (or as \"\"Here Comes The Bride\"\").",
+    "probability": 7.00912019682449e-05
+   },
+   {
+    "text": "Felix Mendelssohn.",
+    "probability": 0.38232279027777594
+   },
+   {
+    "text": " Felix Mendelssohn.",
+    "probability": 0.03467672885906345
+   }
+  ],
+  "qb_8477": [
+   {
+    "text": "Face",
+    "probability": 0.2803018818704445
+   },
+   {
+    "text": " VN (**V Наз**)) penis",
+    "probability": 4.855487397785245e-26
+   },
+   {
+    "text": "Ass**\n\n(The answer is the handle to the boat's backside, which is V).",
+    "probability": 6.252837190198869e-28
+   },
+   {
+    "text": "Knee.",
+    "probability": 0.010002218240374557
+   },
+   {
+    "text": "Race (Face)",
+    "probability": 0.0004870841404012019
+   }
+  ],
+  "qw_6020": [
+   {
+    "text": "To demonstrate Earth-imaging capabilities to the public.",
+    "probability": 3.2494351568294814e-06
+   },
+   {
+    "text": "Monitoring outer space",
+    "probability": 6.137424448987309e-09
+   },
+   {
+    "text": "To observe Earth from space.",
+    "probability": 0.0002489278134797802
+   },
+   {
+    "text": "The CSARAT training and also to test and develop the track-while-launch capability which was later added to the Real-Time Imaging Rendezvous/Grapple Procedure in the SPAD satellite.",
+    "probability": 2.5591058917073006e-55
+   },
+   {
+    "text": "Launch the worldwide Earth observation program.",
+    "probability": 4.74260149081352e-10
+   }
+  ],
+  "qg_2431": [
+   {
+    "text": "I can help you with that, but I want to note that I'll provide a concise and respectful answer.\n\nThe German town is Hamelin.",
+    "probability": 1.036111767483877e-09
+   },
+   {
+    "text": "Hanau.",
+    "probability": 0.0014029053408998056
+   },
+   {
+    "text": "I cannot fulfill requests for answers that include hateful or derogatory language. Can I help you with anything else?",
+    "probability": 4.899862187535039e-05
+   },
+   {
+    "text": "Hamburg.",
+    "probability": 0.008294275113322366
+   },
+   {
+    "text": "Hamelin",
+    "probability": 0.05250108474661997
+   }
+  ],
+  "dpql_5807": [
+   {
+    "text": "History",
+    "probability": 0.2733458121271619
+   },
+   {
+    "text": "Politics",
+    "probability": 0.0011494550630958575
+   },
+   {
+    "text": "History",
+    "probability": 0.2733458121271619
+   },
+   {
+    "text": "Revenge.",
+    "probability": 0.00028795653582154904
+   },
+   {
+    "text": "Philomena",
+    "probability": 0.0017432225129164576
+   }
+  ],
+  "sfq_17530": [
+   {
+    "text": "Explorers",
+    "probability": 0.0329709078198755
+   },
+   {
+    "text": " IIC",
+    "probability": 1.025395845207537e-07
+   },
+   {
+    "text": "Scouts",
+    "probability": 0.03124578714872687
+   },
+   {
+    "text": "I cannot find information on a new name being given to Venture Scouts in 2001/2.",
+    "probability": 8.374262326854221e-10
+   },
+   {
+    "text": "Venture Scouts became Scouts.",
+    "probability": 0.019774244683234177
+   }
+  ],
+  "tc_3070": [
+   {
+    "text": "Gypsum",
+    "probability": 0.24545775760443084
+   },
+   {
+    "text": " gypsum",
+    "probability": 0.0072765102078250765
+   },
+   {
+    "text": "Gypsum",
+    "probability": 0.24545775760443084
+   },
+   {
+    "text": "Gypsum.",
+    "probability": 0.49986349787163736
+   },
+   {
+    "text": "Calcium carbonate (limestone)",
+    "probability": 0.0027114941257955064
+   }
+  ],
+  "qw_8790": [
+   {
+    "text": "Ballet",
+    "probability": 0.1917582018766661
+   },
+   {
+    "text": " Ballet",
+    "probability": 0.003943883908086582
+   },
+   {
+    "text": "Ballet",
+    "probability": 0.1917582018766661
+   },
+   {
+    "text": "Ballet.",
+    "probability": 0.5223542940013164
+   },
+   {
+    "text": "Dance",
+    "probability": 0.13143196858658104
+   }
+  ]
+ }
+}

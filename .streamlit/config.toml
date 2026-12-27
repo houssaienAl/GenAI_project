@@ -1,0 +1,12 @@
+[server]
+# Only this computer can open the page. Without this line, anyone on the same Wi-Fi
+# could, and their questions would spend our API credit.
+address = "localhost"
+# Do not ask for an email address in the terminal at the first launch.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
